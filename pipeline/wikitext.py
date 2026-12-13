@@ -138,6 +138,7 @@ def parse_values(raw):
     """'60 | 85 | 110 | 135 | 160' -> [60, 85, 110, 135, 160]; '55% Intelligence' -> [55].
     Returns (values, unit_text)."""
     raw = raw.replace("{{!}}", "|")
+    raw = re.sub(r"(?<=\d),(?=\d{3}\b)", "", raw)  # 1,150 -> 1150
     vals = [float(x) for x in re.findall(NUM, raw)]
     vals = [int(v) if v.is_integer() else v for v in vals]
     unit = re.sub(NUM, "", raw).replace("|", " ").replace("%", "% ").strip()

@@ -32243,17 +32243,13 @@
      },
      "Max Stored Damage": {
       "text": "700 | 1,400 | 2,100 | 2,800 | 3,500",
-      "unit": ", , , ,",
+      "unit": "",
       "values": [
        700,
-       1,
-       400,
-       2,
-       100,
-       2,
-       800,
-       3,
-       500
+       1400,
+       2100,
+       2800,
+       3500
       ]
      },
      "Radius": {
@@ -92994,18 +92990,16 @@
     "stats": {
      "Damage Increase for Subsequent Stacks": {
       "text": "1,000",
-      "unit": ",",
+      "unit": "",
       "values": [
-       1,
-       0
+       1000
       ]
      },
      "Damage for Initial Stack": {
       "text": "1,000",
-      "unit": ",",
+      "unit": "",
       "values": [
-       1,
-       0
+       1000
       ]
      },
      "Intelligence": {
@@ -96214,15 +96208,13 @@
      },
      "Damage": {
       "text": "550 | 750 | 950 | 1,150 | 1,350",
-      "unit": ", ,",
+      "unit": "",
       "values": [
        550,
        750,
        950,
-       1,
-       150,
-       1,
-       350
+       1150,
+       1350
       ]
      },
      "Damage Scaling": {

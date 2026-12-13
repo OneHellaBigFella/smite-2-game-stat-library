@@ -296,7 +296,11 @@ def build_items():
         it = parse_item(t, pages.get(t, {}))
         if it:
             items[it["name"]] = it
-    # builds_into = reverse of components
+    # Recipes spell names with inconsistent capitalization ("Sands of Time" vs "Sands Of Time"):
+    # canonicalize components to the item's own name, then builds_into = reverse of components.
+    canon = {re.sub(r"[^a-z0-9]", "", n.lower()): n for n in items}
+    for it in items.values():
+        it["components"] = [canon.get(re.sub(r"[^a-z0-9]", "", c.lower()), c) for c in it["components"]]
     for it in items.values():
         it["builds_into"] = sorted(o["name"] for o in items.values() if it["name"] in o["components"])
     return items
