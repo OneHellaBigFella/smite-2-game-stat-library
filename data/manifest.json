@@ -1,0 +1,158 @@
+{
+ "schema_version": 1,
+ "built_at_utc": "2026-12-13T15:30:28Z",
+ "source": "Official SMITE 2 Wiki - https://wiki.smite2.com (game-file stat data + item/god pages + official patch notes)",
+ "latest_patch": {
+  "date": "December 1, 2026",
+  "page": "SMITE 2 Open Beta 49",
+  "name": "The Vigilant Update",
+  "revision_time": "2026-12-07T19:43:35Z",
+  "gods": {
+   "Aphrodite": [
+    "Back Off! > Aspect of Heartbreak > Linked Damage decreased from 60/110/160/210/250 to 50/80/110/140/170"
+   ],
+   "Apollo": [
+    "So Beautiful > Aspect of Harmony > Attack Speed buff duration increased from 3/3.5/4/4.5/5s to 4/4.5/5/5.5/6s",
+    "Serenade > Aspect of Harmony > Ally Shield scaling increased from 3% to 5% of your Max Health"
+   ],
+   "Bacchus": [
+    "Chug > Aspect of Revelry > Duration decreased from 6s to 4/4.5/5/5.5/6s",
+    "Chug > Aspect of Revelry > Bonus Damage decreased from 10/15/20/25/30 to 5/10/15/20/25"
+   ],
+   "Charon": [
+    "Damnation > Now correctly procs Lotus Sickle, Eros' Bow and Soul Locket when it grants its first Shield to an ally"
+   ],
+   "Danzaburou": [
+    "Dishonest Duplication > Aspect of Fellowship > Clone Damage scaling increased from 12.5/13.75/15/16.25/17.5% Strength + 2.5/2.55/2.6/2.65/2.7% Intelligence to 15/17.5/20/22.5/25% Strength + 3/3.5/4/4.5/5% Intelligence"
+   ],
+   "Eset": [
+    "Funeral Rites > Now correctly applies its buff to allies in its aura"
+   ],
+   "Fenrir": [
+    "Seething Howl > Aspect of Loyalty > Now correctly procs Lotus Sickle, Eros' Bow and Soul Locket"
+   ],
+   "Gilgamesh": [
+    "Winds of Shamash > Aspect of Shamash > Now correctly levels like a normal ability at levels 1/3/5/7/9 (currently only at levels 5/9/13/17/20)"
+   ],
+   "Guan Yu": [
+    "Taolu Assault > Bonus hits from Attack Speed now correctly count Attack Speed gained from leveling",
+    "Cavalry Charge > Swing speed now correctly counts Attack Speed gained from leveling"
+   ],
+   "Hades": [
+    "Devour Souls > Heal Scaling reduced from 2.5% Protections + 8% Intelligence to 2.5% Protections + 6% Intelligence",
+    "Pillar of Agony > Protections reduced from 20/35/50/65/80 + 10% Protections to 20/30/40/50/60 + 10% Protections"
+   ],
+   "Hercules": [
+    "Earthbreaker > Strength Scaling increased from 65% to 75%",
+    "Mitigate Wounds > Attack Speed increased from 15/17.5/20/22.5/25% to 20/22.5/25/27.5/30%",
+    "Mitigate Wounds > Aspect: Heal Per Stack increased from 12/17/22/27/32 to 14/19/24/29/34",
+    "Mitigate Wounds > Aspect: Plating increased from 4/6/8/10/12 to 5/8/11/14/17"
+   ],
+   "Horus": [
+    "Fracture > Base: Cleave Damage reduced from 45/80/115/150/185 to 40/70/100/130/160"
+   ],
+   "Ix Chel": [
+    "Threads of Light > Mana Cost increased from 40/45/50/55/60 to 50/55/60/65/70",
+    "Lunar Invocation > Mana Cost decreased from 65/70/75/80/95 to 65/70/75/80/85",
+    "Lunar Invocation > Aspect of the Mother's Light > Now correctly heals allies and yourself for 40/70/100/130/160 + 40% Intelligence (currently 50/85/120/155/180 + 10% Intelligence"
+   ],
+   "Izanami": [
+    "Death Draws Nigh > Percent Penetration per stack decreased from 0.3% to 0.25%",
+    "Dark Portal > Base Damage decreased from 180/260/340/420/500 to 170/240/310/380/450"
+   ],
+   "Jing Wei": [
+    "Explosive Bolts > Strength Scaling increased from 102/104/106/108/110% to 102/105/108/111/114%"
+   ],
+   "Kumbhakarna": [
+    "Sleepy > Item passives and auras now correctly keep working after Kumbhakarna wakes up",
+    "Sleepy > Kumbha no longer keeps tower aggro while asleep",
+    "Groggy Strike > Damage increased from 100/155/210/265/320 + 50% Intelligence to 120/185/250/315/380 + 60% Intelligence",
+    "Mighty Yawn > Now correctly Slows targets that are woken up early",
+    "Mighty Yawn > Aspect of the Rude Awakening > Explosion Damage increased from 80/110/140/170/200 + 60% Intelligence to 100/140/180/220/260 + 75% Intelligence",
+    "Mighty Yawn > Aspect of the Rude Awakening > When explosions overlap, each hit on the same enemy after the first now deals 30% damage",
+    "Mighty Yawn > Aspect of the Rude Awakening > Now correctly damages targets in Epic Uppercut's Knock Up with its second hit"
+   ],
+   "Nox": [
+    "Shadow Lock > Now ticks on initial application, increasing ticks from 4 to 5",
+    "Siphon Darkness > Intelligence Scaling increased from 100% to 110%"
+   ],
+   "Poseidon": [
+    "Basic Attack > Aspect of the Trident > Side Projectile Damage Scaling increased from 5% Attack Damage + 5% Strength + 1% Intelligence to 10% Attack Damage + 10% Strength + 2% Intelligence"
+   ],
+   "Ratatoskr": [
+    "Flurry > Ashwhorl Acorn: Movement Speed buff now correctly lasts 3s (currently permanent)",
+    "Acorn of Yggdrasil > Aspect of the Thickbark > Ashwhorl Acorn > Health decreased from 400 to 350",
+    "Acorn of Yggdrasil > Aspect of the Thickbark > Briskberry Acorn > Health decreased from 400 to 350",
+    "Acorn of Yggdrasil > Aspect of the Thickbark > Thistlethorn Acorn > Health decreased from 400 to 350",
+    "Acorn Blast > Aspect of the Thickbark > Base Damage decreased from 70/90/110/130/150 to 60/80/100/120/140"
+   ],
+   "Ravana": [
+    "Chain of Blows > Aspect of the Rakshasa King > Every 8 stacks of Combo now grants 3% Movement Speed for 8s, stacking up to 3 times",
+    "Tenfold Manifestation > Aspect of the Rakshasa King > Reduced cooldown from 45s to 30s"
+   ],
+   "Sobek": [
+    "Tail Whip > Aspect of Prey > Cooldown reduced from 13s to 8s"
+   ]
+  },
+  "items": {
+   "Chandra's Grace, Heartwood Charm, Lifebinder, Rod of Asclepius, Soul Locket": [
+    "Increased Healing and Shielding > Now correctly increases shields that block only Physical or only Magical damage (currently they get no increase) > This includes Hecate's Repel Magic, Achilles' Radiant Glory, Sphere of Negation, and the Aspect shields from Nox's Shadow Step and Flame of the Night and Artio's Entangling Vines"
+   ],
+   "Contagion": [
+    "Max Stacks decreased from 10 to 8"
+   ],
+   "Demon Blade": [
+    "Strength increased from 30 to 35",
+    "Attack Speed buff increased from 30% to 35%"
+   ],
+   "Doom Orb": [
+    "Stack duration increased from 10s to 15s"
+   ],
+   "Lifebinder": [
+    "Now correctly grants its 8% Healing and Shielding increase (currently none)"
+   ],
+   "Mercury’s Talaria": [
+    "Bonus damage for non-ultimate abilities increased from 8% to 10%",
+    "Bonus damage for non-ultimate movement abilities increased from 10% to 20%",
+    "Now only activates and consumes stacks when an enemy god is hit by the ability. > This will still deal bonus damage to all targets when activated."
+   ],
+   "Oath-Sworn Spear": [
+    "Base Physical Protection Reduction increased from 5 to 6",
+    "Physical Protection Reduction per God Kill or Assist increased from 1 to 2 (still caps at 20, now reached after 7 kills or assists)"
+   ],
+   "Pendulum Blade": [
+    "Strength increased from 30 to 35"
+   ],
+   "Phoenix Feather": [
+    "Magical Protection increased from 40 to 45"
+   ],
+   "Rage": [
+    "Strength increased from 30 to 35"
+   ],
+   "Riptalon": [
+    "No longer grants 10% Basic Attack Damage while above 50% Health"
+   ]
+  },
+  "source": "wiki.smite2.com/w/SMITE_2_Open_Beta_49"
+ },
+ "god_stats_patch_versions": [
+  "0.48.0"
+ ],
+ "gods_json": {
+  "gods_json_revision_time": "2026-12-02T19:00:09Z",
+  "gods_json_revid": 630098
+ },
+ "counts": {
+  "gods": 97,
+  "gods_with_stats": 96,
+  "items_total": 268,
+  "items_active": 261,
+  "by_kind": {
+   "item": 205,
+   "starter": 24,
+   "relic": 12,
+   "curio": 5,
+   "consumable": 15
+  }
+ }
+}
