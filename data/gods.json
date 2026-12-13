@@ -2507,11 +2507,6 @@
      "ability": "3rd Ability: Fleeting Breath",
      "evidence": "DoT, Stun Healing Target",
      "type": "Stun"
-    },
-    {
-     "ability": "3rd Ability: Fleeting Breath",
-     "evidence": "Throw a charm from the underworld that awakens a decaying corpse, applying miasma to enemies in an area, dealing Magical Damage over time",
-     "type": "Charm"
     }
    ],
    "mobility": [],
@@ -46048,9 +46043,9 @@
   "kit": {
    "abilities_considered": 5,
    "counts": {
-    "hard_cc_abilities": 3,
+    "hard_cc_abilities": 2,
     "mobility_abilities": 1,
-    "soft_cc_abilities": 2,
+    "soft_cc_abilities": 1,
     "sustain_abilities": 0
    },
    "damage_abilities": 4,
@@ -46059,16 +46054,6 @@
      "ability": "1st Ability: Ricochet",
      "evidence": "BOUNCING PROJECTILE, STUN MARKED",
      "type": "Stun"
-    },
-    {
-     "ability": "2nd Ability: Mark of the Golden Crow",
-     "evidence": "Bonus Stun Duration.",
-     "type": "Stun"
-    },
-    {
-     "ability": "2nd Ability: Mark of the Golden Crow",
-     "evidence": "Bonus Knockback.",
-     "type": "Knockback"
     },
     {
      "ability": "3rd Ability: Divebomb",
@@ -46087,11 +46072,6 @@
    "other": [],
    "self": [],
    "soft_cc": [
-    {
-     "ability": "2nd Ability: Mark of the Golden Crow",
-     "evidence": "Bonus Slow Duration.",
-     "type": "Slow"
-    },
     {
      "ability": "Ultimate: Sunbreaker",
      "evidence": "LARGE AREA DAMAGE, SLOW MARKED",
@@ -57439,18 +57419,13 @@
   "kit": {
    "abilities_considered": 5,
    "counts": {
-    "hard_cc_abilities": 4,
+    "hard_cc_abilities": 3,
     "mobility_abilities": 2,
     "soft_cc_abilities": 1,
     "sustain_abilities": 0
    },
    "damage_abilities": 4,
    "hard_cc": [
-    {
-     "ability": "Passive: Sleepy",
-     "evidence": "Sleep on Lethal Damage",
-     "type": "Sleep"
-    },
     {
      "ability": "2nd Ability: Groggy Strike",
      "evidence": "Delayed Line Root",
@@ -57460,11 +57435,6 @@
      "ability": "3rd Ability: Mighty Yawn",
      "evidence": "Area Mesmerize, Usable Asleep",
      "type": "Mesmerize"
-    },
-    {
-     "ability": "3rd Ability: Mighty Yawn",
-     "evidence": "Area Mesmerize, Usable Asleep",
-     "type": "Sleep"
     },
     {
      "ability": "Ultimate: Epic Uppercut",

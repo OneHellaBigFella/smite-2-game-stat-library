@@ -24,9 +24,8 @@ HARD_CC = {
     "Banish": r"\bbanish(?:es|ed|ing)?\b",
     "Disarm": r"\bdisarm(?:s|ed|ing)?\b",
     "Pull": r"\bpull(?:s|ed|ing)?\b(?![^.]*\byou\b[^.]*\btoward)",
-    "Charm": r"\bcharm(?:s|ed|ing)?\b",
+    "Charm": r"\bcharmed\b|\bcharms (?:enemies|the|an|all|nearby)\b|\bcharm duration\b",
     "Madness": r"\bmadness\b",
-    "Sleep": r"\bsleep(?:s|ing)?\b|\basleep\b",
 }
 SOFT_CC = {
     "Slow": r"\bslow(?:s|ed|ing)?\b",
@@ -100,7 +99,8 @@ def derive(god):
         if slot.lower() in ("basic attack", ""):
             continue
         out["abilities_considered"] += 1
-        stat_keys = [k for k in ab.get("stats", {}) if not re.search(r"\bself\b", k, re.I)]
+        # "Bonus Stun Duration"-style keys describe conditional extras of an effect described elsewhere
+        stat_keys = [k for k in ab.get("stats", {}) if not re.search(r"\bself\b|^bonus\b|^extra\b", k, re.I)]
         enemy_texts = [ab.get("short", ""), ab.get("description", ""), ". ".join(stat_keys)]
         self_texts = enemy_texts + ab.get("notes", [])
         ref = f"{slot}: {ab.get('name', '')}"
