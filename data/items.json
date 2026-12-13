@@ -4943,6 +4943,7 @@
    "Blinking Abyss",
    "Shell of Rebuke",
    "Sundering Echo",
+   "Talisman of Purification",
    "Time-lock Aegis"
   ],
   "categories": [
@@ -5505,7 +5506,9 @@
    "Starter",
    "Tier 2"
   ],
-  "components": [],
+  "components": [
+   "Sands Of Time"
+  ],
   "cost": 1500,
   "god_specific": false,
   "kind": "starter",
@@ -5731,7 +5734,9 @@
  "Purification Beads": {
   "active": "On Use: Immune to Crowd Control for 2s.\nCooldown: 150s",
   "adaptive_stat": null,
-  "builds_into": [],
+  "builds_into": [
+   "Talisman of Purification"
+  ],
   "categories": [
    "Relics"
   ],
@@ -6530,7 +6535,9 @@
    "intelligence": 25.0,
    "strength": 15.0
   },
-  "builds_into": [],
+  "builds_into": [
+   "Pendulum Of The Ages"
+  ],
   "categories": [
    "Cooldown Rate",
    "Intelligence",
@@ -7978,7 +7985,10 @@
    "Cooldown Rate",
    "Relics"
   ],
-  "components": [],
+  "components": [
+   "Purification Beads",
+   "Mote of Chaos"
+  ],
   "cost": 1250,
   "god_specific": false,
   "kind": "relic",

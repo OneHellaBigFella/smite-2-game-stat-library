@@ -256,7 +256,8 @@ def parse_item(title, page):
     components = []
     for body in find_templates(content, "Recipe"):
         rp = split_params(body)
-        if clean(rp.get("item", "")) == (clean(p.get("name", "")) or title):
+        _n = lambda x: re.sub(r"[^a-z0-9]", "", x.lower())  # noqa: E731
+        if _n(clean(rp.get("item", ""))) in (_n(clean(p.get("name", ""))), _n(title)):
             for k in sorted(k for k in rp if re.fullmatch(r"i\d+", k)):
                 inner = list(find_templates(rp[k], "Recipe"))
                 if inner:
