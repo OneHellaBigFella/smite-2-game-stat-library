@@ -41637,7 +41637,7 @@
   "scaling": "STR",
   "source": {
    "page": "wiki.smite2.com/w/Heimdallr",
-   "page_revision_time": "2026-12-11T18:02:37Z",
+   "page_revision_time": "2026-12-14T10:10:54Z",
    "stats": "wiki.smite2.com/w/Data:Gods.json"
   },
   "stats_by_level": {
@@ -59268,7 +59268,7 @@
   "scaling": "STR",
   "source": {
    "page": "wiki.smite2.com/w/Loki",
-   "page_revision_time": "2026-10-19T10:23:15Z",
+   "page_revision_time": "2026-12-14T10:09:54Z",
    "stats": "wiki.smite2.com/w/Data:Gods.json"
   },
   "stats_by_level": {
@@ -59545,6 +59545,497 @@
   "wiki_specs": [
    "Slayer",
    "Stealth"
+  ]
+ },
+ "Maman Brigitte": {
+  "abilities": [
+   {
+    "description": "Deal Magical Damage to an enemy in front of you",
+    "name": "Maman Brigitte Basic Attack",
+    "notes": [
+     "If multiple enemies are in the area, the enemy closest to the center of the area will be hit",
+     "Has a 3 hit chain. Attacks in order of 0.5, 0.5, 1x damage and swing time"
+    ],
+    "short": "",
+    "slot": "Basic Attack",
+    "stats": {
+     "Cone Angle": {
+      "text": "120 degrees",
+      "unit": "degrees",
+      "values": [
+       120
+      ]
+     },
+     "Damage Scaling": {
+      "text": "100% Strength + 20% Intelligence + 100% Attack Damage",
+      "unit": "% Strength + % Intelligence + % Attack Damage",
+      "values": [
+       100,
+       20,
+       100
+      ]
+     },
+     "Range": {
+      "text": "1.92 meters",
+      "unit": "meters",
+      "values": [
+       1.92
+      ]
+     }
+    }
+   },
+   {
+    "description": "Damaging an enemy with an Attack or Ability applies a stack of Soul Spikes. At max stacks, absorb part of their soul, granting a Soul Orb and dealing Magical Damage based on your Intelligence and the Health they are missing",
+    "name": "Soul Spikes",
+    "notes": [
+     "Each Soul Orb lasts for its own duration",
+     "Soul Orbs empower Explosion of Souls",
+     "You lose all Soul Orbs when you die",
+     "Getting the killing blow on an enemy god, a Brute minion, a jungle boss or large jungle monster also grants a Soul Orb",
+     "Soul Spikes affect gods, minions and jungle monsters. Structures, the Titan, pets and decoys are not affected",
+     "Soul Spikes damage does not trigger item effects"
+    ],
+    "short": "Missing Health Damage",
+    "slot": "Passive",
+    "stats": {
+     "Damage": {
+      "text": "1% of Your Intelligence per 1% of Their Missing Health",
+      "unit": "% of Your Intelligence per % of Their Missing Health",
+      "values": [
+       1,
+       1
+      ]
+     },
+     "Max Soul Orbs": {
+      "text": "5",
+      "unit": "",
+      "values": [
+       5
+      ]
+     },
+     "Missing Health Cap": {
+      "text": "60%",
+      "unit": "%",
+      "values": [
+       60
+      ]
+     },
+     "Soul Orbs Duration": {
+      "text": "30 seconds",
+      "unit": "seconds",
+      "values": [
+       30
+      ]
+     },
+     "Soul Spikes Duration": {
+      "text": "10 seconds",
+      "unit": "seconds",
+      "values": [
+       10
+      ]
+     },
+     "Soul Spikes Stacks to Absorb": {
+      "text": "5",
+      "unit": "",
+      "values": [
+       5
+      ]
+     }
+    }
+   },
+   {
+    "description": "Breathe fire in front of you until you run out of Rum, dealing Magical Damage to enemies and making them burn. Reactivate, or run out of Rum, to slam your bottle, dealing Magical Damage and Stunning nearby enemies",
+    "name": "Party Trick",
+    "notes": [
+     "This is a channeled ability",
+     "The burn hits 4 times over 1.5 seconds",
+     "The more Rum you have left when you slam, the longer the Cooldown",
+     "Cancel to stop without slamming or starting the Cooldown",
+     "Item effects from this ability deal 25% damage. Item healing is not reduced",
+     "Drinking Baron's Brew restores 10 Rum"
+    ],
+    "short": "Channeled Cone Burn, Slam Stun",
+    "slot": "1st Ability",
+    "stats": {
+     "Cone Angle": {
+      "text": "90 degrees",
+      "unit": "degrees",
+      "values": [
+       90
+      ]
+     },
+     "Cost": {
+      "text": "20 | 30 | 40 | 50 | 60 mana",
+      "unit": "mana",
+      "values": [
+       20,
+       30,
+       40,
+       50,
+       60
+      ]
+     },
+     "Empty Bottle Cooldown": {
+      "text": "8 seconds",
+      "unit": "seconds",
+      "values": [
+       8
+      ]
+     },
+     "Flame Damage": {
+      "text": "6 | 14 | 22 | 30 | 38",
+      "unit": "",
+      "values": [
+       6,
+       14,
+       22,
+       30,
+       38
+      ]
+     },
+     "Flame Damage Scaling": {
+      "text": "10% Intelligence",
+      "unit": "% Intelligence",
+      "values": [
+       10
+      ]
+     },
+     "Full Bottle Cooldown": {
+      "text": "16 seconds",
+      "unit": "seconds",
+      "values": [
+       16
+      ]
+     },
+     "Range": {
+      "text": "5.6 meters",
+      "unit": "meters",
+      "values": [
+       5.6
+      ]
+     },
+     "Slam Damage": {
+      "text": "40 | 80 | 120 | 160 | 200",
+      "unit": "",
+      "values": [
+       40,
+       80,
+       120,
+       160,
+       200
+      ]
+     },
+     "Slam Damage Scaling": {
+      "text": "35% Intelligence",
+      "unit": "% Intelligence",
+      "values": [
+       35
+      ]
+     },
+     "Slam Radius": {
+      "text": "2.4 meters",
+      "unit": "meters",
+      "values": [
+       2.4
+      ]
+     },
+     "Stun Duration": {
+      "text": "1.2 seconds",
+      "unit": "seconds",
+      "values": [
+       1.2
+      ]
+     }
+    }
+   },
+   {
+    "description": "Send Madame Fangs slithering forward through enemies, dealing Magical Damage and applying Madame's Mark. Enemies hit multiple times take reduced damage",
+    "name": "Madame Fangs",
+    "notes": [
+     "Marked enemies take extra Magical Damage each time you damage them with an Attack or Ability",
+     "Mark damage does not trigger item effects"
+    ],
+    "short": "Curve Damage, Bonus Damage Mark",
+    "slot": "2nd Ability",
+    "stats": {
+     "Cooldown": {
+      "text": "11 seconds",
+      "unit": "seconds",
+      "values": [
+       11
+      ]
+     },
+     "Cost": {
+      "text": "55 mana",
+      "unit": "mana",
+      "values": [
+       55
+      ]
+     },
+     "Mark Damage Scaling": {
+      "text": "2.5% Intelligence",
+      "unit": "% Intelligence",
+      "values": [
+       2.5
+      ]
+     },
+     "Mark Duration": {
+      "text": "5 seconds",
+      "unit": "seconds",
+      "values": [
+       5
+      ]
+     },
+     "Range": {
+      "text": "9.6 meters",
+      "unit": "meters",
+      "values": [
+       9.6
+      ]
+     },
+     "Repeat Hit Damage": {
+      "text": "7.5 | 11.25 | 15 | 18.75 | 22.5",
+      "unit": "",
+      "values": [
+       7.5,
+       11.25,
+       15,
+       18.75,
+       22.5
+      ]
+     },
+     "Repeat Hit Damage Scaling": {
+      "text": "6% Intelligence",
+      "unit": "% Intelligence",
+      "values": [
+       6
+      ]
+     },
+     "Snake Damage": {
+      "text": "50 | 75 | 100 | 125 | 150",
+      "unit": "",
+      "values": [
+       50,
+       75,
+       100,
+       125,
+       150
+      ]
+     },
+     "Snake Damage Scaling": {
+      "text": "40% Intelligence",
+      "unit": "% Intelligence",
+      "values": [
+       40
+      ]
+     }
+    }
+   },
+   {
+    "description": "Dash forward, dealing Magical Damage to enemies in your path. If you hit an enemy god, possess them, traveling with them untargetable and dealing Magical Damage to them over time. When the possession ends, you Dash out, damaging other enemies in your path",
+    "name": "Spirit Seize",
+    "notes": [
+     "Possessed gods are hit 5 times over 2 seconds",
+     "While Dashing you pass through player made walls",
+     "Reactivate to Dash out early, or cancel to step out"
+    ],
+    "short": "Dash, Possess Gods",
+    "slot": "3rd Ability",
+    "stats": {
+     "Cooldown": {
+      "text": "16 seconds",
+      "unit": "seconds",
+      "values": [
+       16
+      ]
+     },
+     "Cost": {
+      "text": "50 | 60 | 70 | 80 | 90 mana",
+      "unit": "mana",
+      "values": [
+       50,
+       60,
+       70,
+       80,
+       90
+      ]
+     },
+     "Dash Damage": {
+      "text": "60 | 90 | 120 | 150 | 180",
+      "unit": "",
+      "values": [
+       60,
+       90,
+       120,
+       150,
+       180
+      ]
+     },
+     "Dash Damage Scaling": {
+      "text": "10% Intelligence",
+      "unit": "% Intelligence",
+      "values": [
+       10
+      ]
+     },
+     "Possession Damage Per Tick": {
+      "text": "20 | 25 | 30 | 35 | 40",
+      "unit": "",
+      "values": [
+       20,
+       25,
+       30,
+       35,
+       40
+      ]
+     },
+     "Possession Damage Scaling Per Tick": {
+      "text": "10% Intelligence",
+      "unit": "% Intelligence",
+      "values": [
+       10
+      ]
+     },
+     "Range": {
+      "text": "6.4 meters",
+      "unit": "meters",
+      "values": [
+       6.4
+      ]
+     }
+    }
+   },
+   {
+    "description": "Gather an orb of souls and throw it at the target location. It explodes, dealing Magical Damage, Knocking Up enemies and applying Madame's Mark",
+    "name": "Explosion of Souls",
+    "notes": [
+     "Each Soul Orb you hold makes the explosion larger. Expends all Soul Orbs on cast",
+     "You are CC Immune while casting"
+    ],
+    "short": "Area Damage, Knock Up, Bonus Damage Mark",
+    "slot": "Ultimate",
+    "stats": {
+     "Cooldown": {
+      "text": "90 seconds",
+      "unit": "seconds",
+      "values": [
+       90
+      ]
+     },
+     "Cost": {
+      "text": "100 mana",
+      "unit": "mana",
+      "values": [
+       100
+      ]
+     },
+     "Damage": {
+      "text": "190 | 235 | 280 | 325 | 370",
+      "unit": "",
+      "values": [
+       190,
+       235,
+       280,
+       325,
+       370
+      ]
+     },
+     "Damage Scaling": {
+      "text": "85% Intelligence",
+      "unit": "% Intelligence",
+      "values": [
+       85
+      ]
+     },
+     "Max Radius": {
+      "text": "3.84 meters",
+      "unit": "meters",
+      "values": [
+       3.84
+      ]
+     },
+     "Min Radius": {
+      "text": "2.64 meters",
+      "unit": "meters",
+      "values": [
+       2.64
+      ]
+     },
+     "Range": {
+      "text": "7.2 meters",
+      "unit": "meters",
+      "values": [
+       7.2
+      ]
+     }
+    }
+   }
+  ],
+  "archetype": null,
+  "aspect_abilities": [],
+  "attack_range": "Melee",
+  "damage_type": "Magical",
+  "game_descriptors": [],
+  "healer_tier": null,
+  "item_store_roles": [],
+  "kit": {
+   "abilities_considered": 5,
+   "counts": {
+    "hard_cc_abilities": 2,
+    "mobility_abilities": 1,
+    "soft_cc_abilities": 0,
+    "sustain_abilities": 0
+   },
+   "damage_abilities": 5,
+   "hard_cc": [
+    {
+     "ability": "1st Ability: Party Trick",
+     "evidence": "Channeled Cone Burn, Slam Stun",
+     "type": "Stun"
+    },
+    {
+     "ability": "Ultimate: Explosion of Souls",
+     "evidence": "Area Damage, Knock Up, Bonus Damage Mark",
+     "type": "Knockup"
+    }
+   ],
+   "mobility": [
+    {
+     "ability": "3rd Ability: Spirit Seize",
+     "evidence": "Dash, Possess Gods",
+     "type": "Dash"
+    }
+   ],
+   "multi_hit_abilities": 2,
+   "other": [],
+   "self": [
+    {
+     "ability": "Ultimate: Explosion of Souls",
+     "evidence": "You are CC Immune while casting",
+     "type": "CC Immunity"
+    }
+   ],
+   "soft_cc": [],
+   "sustain": []
+  },
+  "name": "Maman Brigitte",
+  "pantheon": "Voodoo",
+  "resource": null,
+  "scaling": null,
+  "source": {
+   "page": "wiki.smite2.com/w/Maman_Brigitte",
+   "page_revision_time": "2026-12-14T11:04:56Z",
+   "stats": null
+  },
+  "stats_by_level": null,
+  "stats_patch_version": null,
+  "title": "Protector of the Dead",
+  "wiki_roles": [
+   "Jungle"
+  ],
+  "wiki_specs": [
+   "Burst Damage",
+   "Mobile"
   ]
  },
  "Medusa": {
@@ -60037,7 +60528,7 @@
   "scaling": "Hybrid",
   "source": {
    "page": "wiki.smite2.com/w/Medusa",
-   "page_revision_time": "2026-10-10T11:43:54Z",
+   "page_revision_time": "2026-12-14T10:10:09Z",
    "stats": "wiki.smite2.com/w/Data:Gods.json"
   },
   "stats_by_level": {
