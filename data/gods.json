@@ -2876,7 +2876,7 @@
     "description": "Make 3 wishes at any time. Gain a charge of Genie's Strength every 10 seconds (-1 second per enemy slain, -5 seconds for gods)",
     "name": "Three Wishes",
     "notes": [],
-    "short": "ONE-TIME POWER UPS",
+    "short": "One-Time Power Ups",
     "slot": "Passive",
     "stats": {
      "Wish": {
@@ -2897,7 +2897,7 @@
      "When sent back, the Kufic symbol(s) will fly to where Aladdin was when he refired",
      "This ability passes through and damages all enemies, and passes through walls"
     ],
-    "short": "DAMAGE BLAST",
+    "short": "Damage Blast",
     "slot": "1st Ability",
     "stats": {
      "Cooldown": {
@@ -3024,7 +3024,7 @@
      "Must have a charge of Genie's Strength when cast to be able to refire. You have 5 seconds to refire",
      "You can cancel this ability at any time"
     ],
-    "short": "DASH AND PUNCH",
+    "short": "Dash and Punch",
     "slot": "2nd Ability",
     "stats": {
      "Cooldown": {
@@ -3121,7 +3121,7 @@
      "Aladdin runs for 8.8 meters or until he reaches 5 meters in height. The wall run will always take 1.25 seconds",
      "Aladdin can wall run along all walls, structures, and player made deployables that he would normally collide with"
     ],
-    "short": "RUN ON WALLS",
+    "short": "Run on Walls",
     "slot": "3rd Ability",
     "stats": {
      "Cooldown": {
@@ -3222,15 +3222,16 @@
     }
    },
    {
-    "description": "Throw the Lamp forward, dealing Magical Damage and stopping on first enemy god hit. If successful, Aladdin and the enemy god are pulled into the lamp to challenge each other",
+    "description": "Throw the Lamp, dealing Magical Damage to the first enemy god hit and pulling you both into the Lamp to duel",
     "name": "Into The Lamp",
     "notes": [
-     "Aladdin and the target have their health restored to a minimum amount. Aladdin's non-ultimate cooldowns are reset. The target's non-ultimate cooldowns are halved",
-     "The Lamp is left behind, allowing any god to enter the lamp and join the ongoing challenge",
+     "When the duel starts, both duelists gain a Shield and Cooldown Rate, and the enemy's non-ultimate cooldowns are halved",
+     "You also gain Protections and a charge of Genie's Strength, and your non-ultimate cooldowns reset",
+     "A successful pull increases this cooldown",
+     "Any god can use the Lamp left behind to join",
+     "Entering the lamp or leaving the lamp requires interacting with the lamp. This interaction takes 0.5 seconds and is interrupted by taking damage",
      "Damage dealt by the initial hit cannot trigger item effects",
      "The fight lasts for 16 seconds, after which everyone is kicked out of the lamp. An escape lamp appears at 8 seconds into a fight",
-     "The escape can open early when either the main Aladdin and fight target (hereby referred to as combatants) die, or if only 1 team remains in the lamp",
-     "Entering the lamp or leaving the lamp requires interacting with the lamp. This interaction takes 0.5 seconds and is interrupted by taking damage",
      "Non-combatants deal 33% reduced damage to and take 33% reduced damage from combatants",
      "If while a fight is active a different Aladdin brings a target into the lamp, they become the new combatants. The previous combatants are now treated as non-combatants and the arena resets its fight timer and closes the escape if it was active",
      "gods outside the lamp cannot target gods inside the lamp. gods inside the lamp cannot target gods outside the lamp",
@@ -3239,7 +3240,7 @@
      "Recalling and Into the Lamp are blocked from being used while inside the lamp",
      "This ability passes through non-god enemies, but stops on walls and enemy gods"
     ],
-    "short": "CAGE YOUR FOES",
+    "short": "Cage Your Foes",
     "slot": "Ultimate",
     "stats": {
      "Cooldown": {
@@ -3363,14 +3364,14 @@
     },
     {
      "ability": "Ultimate: Into The Lamp",
-     "evidence": "If successful, Aladdin and the enemy god are pulled into the lamp to challenge each other",
+     "evidence": "Throw the Lamp, dealing Magical Damage to the first enemy god hit and pulling you both into the Lamp to duel",
      "type": "Pull"
     }
    ],
    "mobility": [
     {
      "ability": "2nd Ability: Sultan's Grace",
-     "evidence": "DASH AND PUNCH",
+     "evidence": "Dash and Punch",
      "type": "Dash"
     },
     {
@@ -3402,7 +3403,7 @@
   "scaling": "Hybrid",
   "source": {
    "page": "wiki.smite2.com/w/Aladdin",
-   "page_revision_time": "2026-11-14T15:44:50Z",
+   "page_revision_time": "2026-12-15T10:21:00Z",
    "stats": "wiki.smite2.com/w/Data:Gods.json"
   },
   "stats_by_level": {
@@ -13299,10 +13300,10 @@
       ]
      },
      "Radius": {
-      "text": "4 meters",
+      "text": "2 meters",
       "unit": "meters",
       "values": [
-       4
+       2
       ]
      },
      "Range": {
@@ -13598,7 +13599,7 @@
   "scaling": "INT",
   "source": {
    "page": "wiki.smite2.com/w/Atlas",
-   "page_revision_time": "2026-11-17T16:42:23Z",
+   "page_revision_time": "2026-12-15T11:28:18Z",
    "stats": "wiki.smite2.com/w/Data:Gods.json"
   },
   "stats_by_level": {
@@ -17119,10 +17120,10 @@
       ]
      },
      "Cat Dash Damage Scaling": {
-      "text": "50% Strength",
+      "text": "40% Strength",
       "unit": "% Strength",
       "values": [
-       50
+       40
       ]
      },
      "Cats Dash Range": {
@@ -17133,10 +17134,10 @@
       ]
      },
      "Cooldown": {
-      "text": "90 seconds",
+      "text": "105 seconds",
       "unit": "seconds",
       "values": [
-       90
+       105
       ]
      },
      "Cost": {
@@ -17283,21 +17284,21 @@
       ]
      },
      "Damage Per Tick": {
-      "text": "15 | 22.5 | 30 | 37.5 | 45",
+      "text": "12 | 18 | 24 | 30 | 36",
       "unit": "",
       "values": [
-       15,
-       22.5,
+       12,
+       18,
+       24,
        30,
-       37.5,
-       45
+       36
       ]
      },
      "Damage Scaling Per Tick": {
-      "text": "22% Strength",
+      "text": "8.8% Strength",
       "unit": "% Strength",
       "values": [
-       22
+       8.8
       ]
      },
      "Disarmed Duration": {
@@ -17595,7 +17596,7 @@
   "scaling": "STR",
   "source": {
    "page": "wiki.smite2.com/w/Bastet",
-   "page_revision_time": "2026-12-01T12:55:00Z",
+   "page_revision_time": "2026-12-15T11:29:59Z",
    "stats": "wiki.smite2.com/w/Data:Gods.json"
   },
   "stats_by_level": {
@@ -17915,21 +17916,21 @@
       ]
      },
      "Scourge Heal Per Hit": {
-      "text": "5 | 6 | 7 | 8 | 9",
+      "text": "6 | 7 | 8 | 9 | 10",
       "unit": "",
       "values": [
-       5,
        6,
        7,
        8,
-       9
+       9,
+       10
       ]
      },
      "Scourge Heal Scaling Per Hit": {
-      "text": "7% Physical Protection",
+      "text": "6% Physical Protection",
       "unit": "% Physical Protection",
       "values": [
-       7
+       6
       ]
      },
      "Scourge Range": {
@@ -18778,7 +18779,7 @@
   "scaling": "STR",
   "source": {
    "page": "wiki.smite2.com/w/Bellona",
-   "page_revision_time": "2026-10-07T01:02:10Z",
+   "page_revision_time": "2026-12-15T11:30:27Z",
    "stats": "wiki.smite2.com/w/Data:Gods.json"
   },
   "stats_by_level": {
@@ -19762,10 +19763,10 @@
     "slot": "3rd Ability",
     "stats": {
      "Cooldown": {
-      "text": "4 seconds",
+      "text": "16 seconds",
       "unit": "seconds",
       "values": [
-       4
+       16
       ]
      },
      "Cost": {
@@ -19829,13 +19830,6 @@
       "unit": "meters",
       "values": [
        4.8
-      ]
-     },
-     "Refire Cooldown": {
-      "text": "12 seconds",
-      "unit": "seconds",
-      "values": [
-       12
       ]
      },
      "Slow": {
@@ -20008,7 +20002,7 @@
   "scaling": "Hybrid",
   "source": {
    "page": "wiki.smite2.com/w/Cabrakan",
-   "page_revision_time": "2026-11-16T13:10:25Z",
+   "page_revision_time": "2026-12-15T11:31:12Z",
    "stats": "wiki.smite2.com/w/Data:Gods.json"
   },
   "stats_by_level": {
@@ -20333,9 +20327,17 @@
      "The amount stolen is based off of the base heal effect and does not include any increase or reduction applied",
      "Severing an enemy's soul increases Healing stolen from them by 20% for 5 seconds"
     ],
-    "short": "STEALS ENEMY HEALING",
+    "short": "Steals Enemy Healing",
     "slot": "Passive",
-    "stats": {}
+    "stats": {
+     "Radius": {
+      "text": "6.4 meters",
+      "unit": "meters",
+      "values": [
+       6.4
+      ]
+     }
+    }
    },
    {
     "description": "Spit venom with your snake tail that passes through enemies dealing Magical Damage",
@@ -20347,7 +20349,7 @@
      "Each projectile that hits the same target deals 20% less damage",
      "This ability passes through and damages all enemies, and passes through walls"
     ],
-    "short": "STUNS WHEN CHARGED",
+    "short": "Stuns When Charged",
     "slot": "1st Ability",
     "stats": {
      "Cooldown": {
@@ -20427,7 +20429,7 @@
      "Killing souls with this ability enhances its damage by 15% for the remaining duration up to 3 times. At 3 stacks the entire area immediately applies 3 stacks of the Slow",
      "You can cancel this ability at any time"
     ],
-    "short": "CHANNEL CONE SLOW",
+    "short": "Channel Cone Slow",
     "slot": "2nd Ability",
     "stats": {
      "Cone Angle": {
@@ -20524,7 +20526,7 @@
     "notes": [
      "Killing a soul Heals you and reduces Soul Expulsion's cooldown by 2 seconds"
     ],
-    "short": "LEAP, KILL SOULS TO HEAL",
+    "short": "Leap, Kill Souls to Heal",
     "slot": "3rd Ability",
     "stats": {
      "Cooldown": {
@@ -20615,7 +20617,7 @@
      "Using this ability alerts all of your heads",
      "This ability can be cleansed"
     ],
-    "short": "AREA LIFT, THEN THROW",
+    "short": "Area Life, Then Throw",
     "slot": "Ultimate",
     "stats": {
      "Cooldown": {
@@ -20685,7 +20687,7 @@
      "Every 3 god Soul kills causes this ability to tick an additional time",
      "You can cancel this ability at any time"
     ],
-    "short": "CHANNEL CONE SLOW",
+    "short": "Channel Cone Slow",
     "slot": "2nd Ability",
     "stats": {
      "Cone Angle": {
@@ -20782,7 +20784,7 @@
     "notes": [
      "Killing a soul reduces Soul Expulsion's cooldown by 2 seconds"
     ],
-    "short": "LEAP, KILL SOULS = LONGER BREATH",
+    "short": "Leap, Kill Souls = Longer Breath",
     "slot": "3rd Ability",
     "stats": {
      "Cooldown": {
@@ -20851,7 +20853,7 @@
      "Using this ability alerts all of your heads",
      "This ability can be cleansed"
     ],
-    "short": "AREA KNOCKUP",
+    "short": "Area Knockup",
     "slot": "Ultimate",
     "stats": {
      "Cooldown": {
@@ -20927,7 +20929,7 @@
    "hard_cc": [
     {
      "ability": "1st Ability: Paralyzing Spit",
-     "evidence": "STUNS WHEN CHARGED",
+     "evidence": "Stuns When Charged",
      "type": "Stun"
     },
     {
@@ -20939,7 +20941,7 @@
    "mobility": [
     {
      "ability": "3rd Ability: Soul Expulsion",
-     "evidence": "LEAP, KILL SOULS TO HEAL",
+     "evidence": "Leap, Kill Souls to Heal",
      "type": "Leap"
     }
    ],
@@ -20949,19 +20951,19 @@
    "soft_cc": [
     {
      "ability": "2nd Ability: Ghastly Breath",
-     "evidence": "CHANNEL CONE SLOW",
+     "evidence": "Channel Cone Slow",
      "type": "Slow"
     }
    ],
    "sustain": [
     {
      "ability": "Passive: Spirit of Death",
-     "evidence": "STEALS ENEMY HEALING",
+     "evidence": "Steals Enemy Healing",
      "type": "Heal"
     },
     {
      "ability": "3rd Ability: Soul Expulsion",
-     "evidence": "LEAP, KILL SOULS TO HEAL",
+     "evidence": "Leap, Kill Souls to Heal",
      "type": "Heal"
     }
    ]
@@ -20972,7 +20974,7 @@
   "scaling": "INT",
   "source": {
    "page": "wiki.smite2.com/w/Cerberus",
-   "page_revision_time": "2026-11-17T11:32:03Z",
+   "page_revision_time": "2026-12-15T11:33:20Z",
    "stats": "wiki.smite2.com/w/Data:Gods.json"
   },
   "stats_by_level": {
@@ -22333,7 +22335,7 @@
     "description": "After 5 successful Basic Attacks, the next ability you use costs 0 mana, has Lower Cooldown, and Heals you",
     "name": "Overflow",
     "notes": [],
-    "short": "FREE CAST AFTER HITS",
+    "short": "Free Cast After Hits",
     "slot": "Passive",
     "stats": {
      "Heal": {
@@ -22366,7 +22368,7 @@
      "The Axe remains deployed to empower Torrent or Rain Dance",
      "Reactivate to destroy the Axe early"
     ],
-    "short": "AXE THROW AOE",
+    "short": "Axe Throw AOE",
     "slot": "1st Ability",
     "stats": {
      "Axe Duration": {
@@ -22438,7 +22440,7 @@
      "If you Dash, you will still do the area attack upon reaching the Axe",
      "Minions provide 1 stack, gods provide 2 stacks"
     ],
-    "short": "TELEPORT TO AXE, APIN + PROTECT",
+    "short": "Teleport to Axe, Spin + Protect",
     "slot": "2nd Ability",
     "stats": {
      "Attack Radius": {
@@ -22557,7 +22559,7 @@
      "Enemies in both Rain Storms are Slowed and Debuffed for twice as much",
      "Grants a stack of Overflow every 1.5s"
     ],
-    "short": "AREA HEAL, SLOW",
+    "short": "Area Heal, Slow",
     "slot": "3rd Ability",
     "stats": {
      "Attack Speed Slow": {
@@ -22652,7 +22654,7 @@
      "You are CC Immune and gain Damage Mitigation while Channeling",
      "Enemies are knocked straight up"
     ],
-    "short": "AREA SILENCE AND KNOCKUP",
+    "short": "Area Silence and Knockup",
     "slot": "Ultimate",
     "stats": {
      "Cooldown": {
@@ -22731,7 +22733,7 @@
      "If you Dash, you will still do the area attack upon reaching the Axe",
      "Minions provide 1 stack, gods provide 2 stacks"
     ],
-    "short": "TELEPORT TO AXE, SPIN + PROTECT",
+    "short": "Teleport to Axe, Spin + Protect",
     "slot": "2nd Ability",
     "stats": {
      "Attack Radius": {
@@ -22849,7 +22851,7 @@
      "If the Axe is deployed, create a Rain Storm at the Axe's location as well",
      "Enemies in both Rain Storms are Slowed and Debuffed for twice as much"
     ],
-    "short": "AREA DAMAGE, SLOW",
+    "short": "Area Damage, Slow",
     "slot": "3rd Ability",
     "stats": {
      "Attack Speed Slow": {
@@ -22914,6 +22916,13 @@
        -40
       ]
      },
+     "Healing Reduction Duration": {
+      "text": "5 seconds",
+      "unit": "seconds",
+      "values": [
+       5
+      ]
+     },
      "Radius": {
       "text": "6.4 meters",
       "unit": "meters",
@@ -22960,19 +22969,19 @@
    "hard_cc": [
     {
      "ability": "Ultimate: Storm Call",
-     "evidence": "AREA SILENCE AND KNOCKUP",
+     "evidence": "Area Silence and Knockup",
      "type": "Knockup"
     },
     {
      "ability": "Ultimate: Storm Call",
-     "evidence": "AREA SILENCE AND KNOCKUP",
+     "evidence": "Area Silence and Knockup",
      "type": "Silence"
     }
    ],
    "mobility": [
     {
      "ability": "2nd Ability: Torrent",
-     "evidence": "TELEPORT TO AXE, APIN + PROTECT",
+     "evidence": "Teleport to Axe, Spin + Protect",
      "type": "Teleport"
     }
    ],
@@ -22988,7 +22997,7 @@
    "soft_cc": [
     {
      "ability": "3rd Ability: Rain Dance",
-     "evidence": "AREA HEAL, SLOW",
+     "evidence": "Area Heal, Slow",
      "type": "Slow"
     }
    ],
@@ -23000,7 +23009,7 @@
     },
     {
      "ability": "3rd Ability: Rain Dance",
-     "evidence": "AREA HEAL, SLOW",
+     "evidence": "Area Heal, Slow",
      "type": "Heal"
     },
     {
@@ -23016,7 +23025,7 @@
   "scaling": "Hybrid",
   "source": {
    "page": "wiki.smite2.com/w/Chaac",
-   "page_revision_time": "2026-10-11T12:47:01Z",
+   "page_revision_time": "2026-12-15T11:35:35Z",
    "stats": "wiki.smite2.com/w/Data:Gods.json"
   },
   "stats_by_level": {
@@ -24381,6 +24390,13 @@
        1.5
       ]
      },
+     "Radius": {
+      "text": "4.8 meters",
+      "unit": "meters",
+      "values": [
+       4.8
+      ]
+     },
      "Strength": {
       "text": "5 + 1 Per Level",
       "unit": "+ Per Level",
@@ -24691,6 +24707,13 @@
        65
       ]
      },
+     "Radius": {
+      "text": "0.96 meters",
+      "unit": "meters",
+      "values": [
+       0.96
+      ]
+     },
      "Range": {
       "text": "19.2 meters",
       "unit": "meters",
@@ -24950,13 +24973,6 @@
        310
       ]
      },
-     "Damage Scaling": {
-      "text": "65% Strength",
-      "unit": "% Strength",
-      "values": [
-       65
-      ]
-     },
      "Range": {
       "text": "19.2 meters",
       "unit": "meters",
@@ -24980,6 +24996,20 @@
        150,
        200,
        250
+      ]
+     },
+     "Slow": {
+      "text": "20%",
+      "unit": "%",
+      "values": [
+       20
+      ]
+     },
+     "Slow Duration": {
+      "text": "1.5 seconds",
+      "unit": "seconds",
+      "values": [
+       1.5
       ]
      }
     }
@@ -25070,7 +25100,7 @@
   "scaling": "STR",
   "source": {
    "page": "wiki.smite2.com/w/Chiron",
-   "page_revision_time": "2026-10-20T12:30:58Z",
+   "page_revision_time": "2026-12-15T11:39:42Z",
    "stats": "wiki.smite2.com/w/Data:Gods.json"
   },
   "stats_by_level": {
@@ -25703,7 +25733,15 @@
     "notes": [],
     "short": "",
     "slot": "Passive",
-    "stats": {}
+    "stats": {
+     "Radius": {
+      "text": "6 meters",
+      "unit": "meters",
+      "values": [
+       6
+      ]
+     }
+    }
    },
    {
     "description": "Create a rift in time that deals Magical Damage to all enemies in the area. Hitting a god reduces all ability cooldowns by 1s for every friendly god in your Time Field",
@@ -26082,7 +26120,7 @@
   "scaling": "Hybrid",
   "source": {
    "page": "wiki.smite2.com/w/Chronos",
-   "page_revision_time": "2026-10-06T22:34:10Z",
+   "page_revision_time": "2026-12-15T11:40:19Z",
    "stats": "wiki.smite2.com/w/Data:Gods.json"
   },
   "stats_by_level": {
@@ -33390,7 +33428,7 @@
     }
    },
    {
-    "description": "Gain Protections, Leap forward, and grab onto an enemy, dealing Physical Damage repeatedly to all nearby enemies",
+    "description": "Gain Protections, Leap forward, and grab onto an enemy, *Slowing them and dealing Physical Damage repeatedly to all nearby enemies",
     "name": "Brutalize",
     "notes": [
      "You are Displacement Immune while Channeling",
@@ -33492,6 +33530,13 @@
       "values": [
        15
       ]
+     },
+     "Slow Duration": {
+      "text": "1.5 seconds",
+      "unit": "seconds",
+      "values": [
+       1.5
+      ]
      }
     }
    }
@@ -33578,7 +33623,7 @@
   "scaling": "STR",
   "source": {
    "page": "wiki.smite2.com/w/Fenrir",
-   "page_revision_time": "2026-10-11T13:02:04Z",
+   "page_revision_time": "2026-12-15T11:44:39Z",
    "stats": "wiki.smite2.com/w/Data:Gods.json"
   },
   "stats_by_level": {
@@ -33899,7 +33944,7 @@
     "description": "Any time you deal a killing blow, the nearest allied god receives the credit and you receive the rewards for an assist instead plus a bonus amount of gold. In addition, your assist range and the time before you lose assist credit is increased",
     "name": "Good Fortune",
     "notes": [],
-    "short": "GIFT KILLS TO ALLIES",
+    "short": "Gift Kills to Allies",
     "slot": "Passive",
     "stats": {
      "Bonus Gold Per Gifted God Kill": {
@@ -33919,7 +33964,7 @@
      "Bonus Damage buff stacks up to 5 times. Minions grant 1 stack and gods grant 2",
      "This ability passes through and damages all enemies, and passes through walls"
     ],
-    "short": "LINE DAMAGE, MARKS",
+    "short": "Line Damage, Marks",
     "slot": "1st Ability",
     "stats": {
      "Bonus Damage": {
@@ -34010,12 +34055,14 @@
     "description": "Rise into the lotus position Silencing enemies in front of you and increasing Protections of nearby allied gods",
     "name": "Ohm",
     "notes": [
+     "This is a channeled ability",
+     "This ability lasts up to 2 seconds",
      "Ganesha gains an additional 50% of the Protections he provides",
      "You are Displacement Immune while Channeling",
      "You are Slowed while Channeling",
      "You can cancel this ability at any time"
     ],
-    "short": "CHANNEL CONE SILENCE",
+    "short": "Channel Cone Silence",
     "slot": "2nd Ability",
     "stats": {
      "Cone Angle": {
@@ -34084,7 +34131,7 @@
      "You cannot cancel this ability while Dashing, but you can on contact with an enemy god",
      "Canceling this ability early ends the Stun immediately and doesn't Knock Up"
     ],
-    "short": "DASH AND KNOCKUP",
+    "short": "Dash and Knockup",
     "slot": "3rd Ability",
     "stats": {
      "Cooldown": {
@@ -34153,7 +34200,7 @@
      "Enemies continue to take Magical Damage if they stay in the field",
      "Minions take 40% reduced damage from this ability"
     ],
-    "short": "SLOWING, DAMAGING PRISON",
+    "short": "Slowing, Damaging Prison",
     "slot": "Ultimate",
     "stats": {
      "Cooldown": {
@@ -34251,7 +34298,7 @@
     "description": "Any time you deal a killing blow on an enemy god, you gain permanent Cooldown Rate. In addition, your assist range is increased and the time before you lose assist credit is increased by 5 seconds.",
     "name": "Good Fortune",
     "notes": [],
-    "short": "KILLS GRANT COOLDOWN",
+    "short": "Kills Grant Cooldown",
     "slot": "Passive",
     "stats": {
      "Bonus Cooldown Rate": {
@@ -34271,7 +34318,7 @@
      "Bonus Damage buff stacks up to 5 times. Minions grant 1 stack and gods grant 2",
      "This ability passes through and damages all enemies, and passes through walls"
     ],
-    "short": "LINE DAMAGE, MARKS",
+    "short": "Line Damage, Marks",
     "slot": "1st Ability",
     "stats": {
      "Bonus Damage": {
@@ -34362,10 +34409,12 @@
     "description": "Rise into the lotus position, dealing Magical Damage repeatedly to enemies in front of you and increasing Movement Speed of nearby allies gods.",
     "name": "Ohm",
     "notes": [
+     "This is a channeled ability",
+     "This ability hits 6 times over 2 seconds",
      "You are Displacement and Slow Immune while Channeling",
      "You can cancel this ability at any time"
     ],
-    "short": "CHANNEL CONE DAMAGE",
+    "short": "Channel Cone Damage",
     "slot": "2nd Ability",
     "stats": {
      "Cone Angle": {
@@ -34398,21 +34447,21 @@
       ]
      },
      "Damage Scaling per Tick": {
-      "text": "25% Intelligence",
+      "text": "30% Intelligence",
       "unit": "% Intelligence",
       "values": [
-       25
+       30
       ]
      },
      "Damage per Tick": {
-      "text": "30 | 40 | 50 | 60 | 70",
+      "text": "35 | 45 | 55 | 65 | 75",
       "unit": "",
       "values": [
-       30,
-       40,
-       50,
-       60,
-       70
+       35,
+       45,
+       55,
+       65,
+       75
       ]
      },
      "Movement Speed": {
@@ -34438,7 +34487,7 @@
      "Enemies continue to take Magical Damage if they stay in the field",
      "Minions take 40% reduced damage from this ability"
     ],
-    "short": "SLOWING, DAMAGING PRISON",
+    "short": "Slowing, Damaging Prison",
     "slot": "Ultimate",
     "stats": {
      "Cooldown": {
@@ -34550,7 +34599,7 @@
    "hard_cc": [
     {
      "ability": "2nd Ability: Ohm",
-     "evidence": "CHANNEL CONE SILENCE",
+     "evidence": "Channel Cone Silence",
      "type": "Silence"
     },
     {
@@ -34560,14 +34609,14 @@
     },
     {
      "ability": "3rd Ability: Remove Obstacles",
-     "evidence": "DASH AND KNOCKUP",
+     "evidence": "Dash and Knockup",
      "type": "Knockup"
     }
    ],
    "mobility": [
     {
      "ability": "3rd Ability: Remove Obstacles",
-     "evidence": "DASH AND KNOCKUP",
+     "evidence": "Dash and Knockup",
      "type": "Dash"
     }
    ],
@@ -34583,7 +34632,7 @@
    "soft_cc": [
     {
      "ability": "Ultimate: Dharmic Pillars",
-     "evidence": "SLOWING, DAMAGING PRISON",
+     "evidence": "Slowing, Damaging Prison",
      "type": "Slow"
     }
    ],
@@ -34595,7 +34644,7 @@
   "scaling": "INT",
   "source": {
    "page": "wiki.smite2.com/w/Ganesha",
-   "page_revision_time": "2026-10-06T23:55:21Z",
+   "page_revision_time": "2026-12-15T11:45:44Z",
    "stats": "wiki.smite2.com/w/Data:Gods.json"
   },
   "stats_by_level": {
@@ -36171,14 +36220,14 @@
       ]
      },
      "Kick Damage": {
-      "text": "60 | 90 | 120 | 150 | 180",
+      "text": "70 | 115 | 160 | 205 | 250",
       "unit": "",
       "values": [
-       60,
-       90,
-       120,
-       150,
-       180
+       70,
+       115,
+       160,
+       205,
+       250
       ]
      },
      "Kick Damage Scaling": {
@@ -36647,14 +36696,14 @@
       ]
      },
      "Kick Damage": {
-      "text": "60 | 90 | 120 | 150 | 180",
+      "text": "70 | 115 | 160 | 205 | 250",
       "unit": "",
       "values": [
-       60,
-       90,
-       120,
-       150,
-       180
+       70,
+       115,
+       160,
+       205,
+       250
       ]
      },
      "Kick Damage Scaling": {
@@ -36805,14 +36854,14 @@
       ]
      },
      "Fire Wall Tick Damage": {
-      "text": "10 | 17.5 | 25 | 32.5 | 40",
+      "text": "8 | 14 | 22 | 28 | 34",
       "unit": "",
       "values": [
-       10,
-       17.5,
-       25,
-       32.5,
-       40
+       8,
+       14,
+       22,
+       28,
+       34
       ]
      },
      "Fire Wall Tick Damage Scaling": {
@@ -36960,7 +37009,7 @@
   "scaling": "STR",
   "source": {
    "page": "wiki.smite2.com/w/Gilgamesh",
-   "page_revision_time": "2026-12-01T13:03:38Z",
+   "page_revision_time": "2026-12-15T10:31:18Z",
    "stats": "wiki.smite2.com/w/Data:Gods.json"
   },
   "stats_by_level": {
@@ -37248,7 +37297,7 @@
     "name": "Guan Yu Basic Attack",
     "notes": [
      "If multiple enemies are in the area, the enemy closest to the center of the area will be hit",
-     "Has a 4 hit chain. Attacks in order of 1, 1, 1.3, 1.75x damage and swing time. The third hit cleaves"
+     "Has a 4 hit chain. Attacks in order of 1, 1, 1.3, 1.75x damage and swing time. The third hit cleaves and the final hit has increased range"
     ],
     "short": "",
     "slot": "Basic Attack",
@@ -37267,6 +37316,13 @@
        100,
        20,
        100
+      ]
+     },
+     "Final Hit Range": {
+      "text": "2.56 meters",
+      "unit": "meters",
+      "values": [
+       2.56
       ]
      },
      "Range": {
@@ -38142,7 +38198,7 @@
   "scaling": "Hybrid",
   "source": {
    "page": "wiki.smite2.com/w/Guan_Yu",
-   "page_revision_time": "2026-10-11T13:08:07Z",
+   "page_revision_time": "2026-12-15T11:47:03Z",
    "stats": "wiki.smite2.com/w/Data:Gods.json"
   },
   "stats_by_level": {
@@ -38793,10 +38849,11 @@
       ]
      },
      "Damage Scaling": {
-      "text": "95% Strength",
-      "unit": "% Strength",
+      "text": "110% Strength + 55% Attack Damage",
+      "unit": "% Strength + % Attack Damage",
       "values": [
-       95
+       110,
+       55
       ]
      },
      "Range": {
@@ -39030,14 +39087,14 @@
       ]
      },
      "Strength": {
-      "text": "5 | 10 | 15 | 20 | 25",
+      "text": "15 | 20 | 25 | 30 | 35",
       "unit": "",
       "values": [
-       5,
-       10,
        15,
        20,
-       25
+       25,
+       30,
+       35
       ]
      }
     }
@@ -39077,21 +39134,21 @@
       ]
      },
      "Dash Damage": {
-      "text": "50 | 80 | 110 | 140 | 170",
+      "text": "60 | 90 | 120 | 150 | 180",
       "unit": "",
       "values": [
-       50,
-       80,
-       110,
-       140,
-       170
+       60,
+       90,
+       120,
+       150,
+       180
       ]
      },
      "Dash Damage Scaling": {
-      "text": "60% Strength",
+      "text": "70% Strength",
       "unit": "% Strength",
       "values": [
-       60
+       70
       ]
      },
      "Max Stacks": {
@@ -39123,21 +39180,21 @@
       ]
      },
      "Swing Damage": {
-      "text": "50 | 80 | 110 | 140 | 170",
+      "text": "60 | 90 | 120 | 150 | 180",
       "unit": "",
       "values": [
-       50,
-       80,
-       110,
-       140,
-       170
+       60,
+       90,
+       120,
+       150,
+       180
       ]
      },
      "Swing Damage Scaling": {
-      "text": "60% Strength",
+      "text": "70% Strength",
       "unit": "% Strength",
       "values": [
-       60
+       70
       ]
      }
     }
@@ -39214,7 +39271,7 @@
   "scaling": "STR",
   "source": {
    "page": "wiki.smite2.com/w/Hachiman",
-   "page_revision_time": "2026-11-16T13:12:32Z",
+   "page_revision_time": "2026-12-15T10:33:14Z",
    "stats": "wiki.smite2.com/w/Data:Gods.json"
   },
   "stats_by_level": {
@@ -42109,7 +42166,7 @@
     "description": "Conjure a burst around you that deals Magical Damage to nearby enemies",
     "name": "Repulse",
     "notes": [
-     "With Hel's maximum +20% Dark Stance Attunement, Repulse deals 84 / 144 / 204 / 264 / 324 (+132% Intelligence) Magical Damage across ranks 1–5."
+     "With Hel's maximum +20% Dark Stance Attunement, Repulse deals 84 / 144 / 204 / 264 / 324 (+132% Intelligence) Magical Damage across ranks 1–5"
     ],
     "short": "Area Damage",
     "slot": "3rd Ability",
@@ -42160,7 +42217,7 @@
     }
    },
    {
-    "description": "Switch between Dark and Light Stances. You gain Mana Regen in both stances.\nYou and nearby allied gods gain Strength and Intelligence",
+    "description": "Switch between Dark and Light Stances. You gain Mana Regen in both stances\nYou gain Intelligence and nearby allied gods gain Strength and Intelligence",
     "name": "Switch Stances",
     "notes": [],
     "short": "Switch Stances",
@@ -42186,10 +42243,10 @@
       ]
      },
      "Mana Regen": {
-      "text": "3 | 3 | 4 | 5 | 6 | 7",
+      "text": "0 | 3 | 4 | 5 | 6 | 7",
       "unit": "",
       "values": [
-       3,
+       0,
        3,
        4,
        5,
@@ -42204,7 +42261,7 @@
        8.8
       ]
      },
-     "Self Strength and Intelligence": {
+     "Self Intelligence": {
       "text": "0 | 30 | 40 | 50 | 60 | 70",
       "unit": "",
       "values": [
@@ -42334,9 +42391,13 @@
       ]
      },
      "Cooldown": {
-      "text": "12 seconds",
+      "text": "16 | 15 | 14 | 13 | 12 seconds",
       "unit": "seconds",
       "values": [
+       16,
+       15,
+       14,
+       13,
        12
       ]
      },
@@ -42439,14 +42500,14 @@
       ]
      },
      "Self Heal": {
-      "text": "45 | 60 | 75 | 90 | 105",
+      "text": "20 | 35 | 50 | 65 | 80",
       "unit": "",
       "values": [
-       45,
-       60,
-       75,
-       90,
-       105
+       20,
+       35,
+       50,
+       65,
+       80
       ]
      },
      "Self Heal Scaling": {
@@ -42459,7 +42520,7 @@
     }
    },
    {
-    "description": "Switch between Dark and Light Stances. You gain Mana Regen in both stances.\nYou and nearby allied gods gain Protections",
+    "description": "Switch between Dark and Light Stances. You gain Mana Regen in both stances\nYou and nearby allied gods gain Protections",
     "name": "Switch Stances",
     "notes": [],
     "short": "Switch Stances",
@@ -42485,10 +42546,10 @@
       ]
      },
      "Mana Regen": {
-      "text": "3 | 3 | 4 | 5 | 6 | 7",
+      "text": "0 | 3 | 4 | 5 | 6 | 7",
       "unit": "",
       "values": [
-       3,
+       0,
        3,
        4,
        5,
@@ -42606,7 +42667,7 @@
     "description": "Conjure a burst around you that deals Magical Damage to nearby enemies",
     "name": "Repulse",
     "notes": [
-     "With Hel's maximum +20% Dark Stance Attunement, Repulse deals 84 / 144 / 204 / 264 / 324 (+132% Intelligence) Magical Damage across ranks 1–5.",
+     "With Hel's maximum +20% Dark Stance Attunement, Repulse deals 84 / 144 / 204 / 264 / 324 (+132% Intelligence) Magical Damage across ranks 1–5",
      "When attuned to Dark Stance, enemies hit are Knocked Back"
     ],
     "short": "Area Damage",
@@ -42658,7 +42719,7 @@
     }
    },
    {
-    "description": "Switch between Dark and Light Stances. You gain Mana Regen in both stances.\nYour abilities deal Damage and you gain Strength and Intelligence; nearby allied gods gain a reduced amount",
+    "description": "Switch between Dark and Light Stances. You gain Mana Regen in both stances\nYour abilities deal Damage and you gain Intelligence; nearby allied gods gain Strength and Intelligence",
     "name": "Switch Stances",
     "notes": [
      "When attuned to Dark Stance, summon an area that repeatedly deals Magical Damage and Executes low Health enemies",
@@ -42734,10 +42795,10 @@
       ]
      },
      "Mana Regen": {
-      "text": "3 | 3 | 4 | 5 | 6 | 7",
+      "text": "0 | 3 | 4 | 5 | 6 | 7",
       "unit": "",
       "values": [
-       3,
+       0,
        3,
        4,
        5,
@@ -42894,9 +42955,13 @@
       ]
      },
      "Cooldown": {
-      "text": "12 seconds",
+      "text": "16 | 15 | 14 | 13 | 12 seconds",
       "unit": "seconds",
       "values": [
+       16,
+       15,
+       14,
+       13,
        12
       ]
      },
@@ -43007,14 +43072,14 @@
       ]
      },
      "Self Heal": {
-      "text": "45 | 60 | 75 | 90 | 105",
+      "text": "20 | 35 | 50 | 65 | 80",
       "unit": "",
       "values": [
-       45,
-       60,
-       75,
-       90,
-       105
+       20,
+       35,
+       50,
+       65,
+       80
       ]
      },
      "Self Heal Scaling": {
@@ -43027,7 +43092,7 @@
     }
    },
    {
-    "description": "Switch between Dark and Light Stances. You gain Mana Regen in both stances.\nYour abilities Heal and support allies and you gain Protections. Nearby allied gods gain less Protections",
+    "description": "Switch between Dark and Light Stances. You gain Mana Regen in both stances\nYour abilities Heal and support allies and you gain Protections. Nearby allied gods gain less Protections",
     "name": "Switch Stances",
     "notes": [
      "When attuned to Light Stance, summon an area that prevents allied gods from dying",
@@ -43070,10 +43135,10 @@
       ]
      },
      "Mana Regen": {
-      "text": "3 | 3 | 4 | 5 | 6 | 7",
+      "text": "0 | 3 | 4 | 5 | 6 | 7",
       "unit": "",
       "values": [
-       3,
+       0,
        3,
        4,
        5,
@@ -43185,7 +43250,7 @@
   "scaling": "Hybrid",
   "source": {
    "page": "wiki.smite2.com/w/Hel",
-   "page_revision_time": "2026-11-30T10:34:28Z",
+   "page_revision_time": "2026-12-15T10:38:41Z",
    "stats": "wiki.smite2.com/w/Data:Gods.json"
   },
   "stats_by_level": {
@@ -45512,7 +45577,7 @@
     "description": "When Critically Hit or taking more than 25% of your Health in a single blow, become Suntouched, reducing active cooldowns and Marking the enemy who triggered this effect. While Suntouched, you cannot be Critically Hit or send another Mark.",
     "name": "Suntouched",
     "notes": [],
-    "short": "MARK ATTACKERS",
+    "short": "Mark Attackers",
     "slot": "Passive",
     "stats": {
      "Buff Duration": {
@@ -45532,7 +45597,7 @@
      "Ricochet bounces an additional time if you have 400 or more Intelligence",
      "This ability passes through and damages all enemies, but bounces off walls"
     ],
-    "short": "BOUNCING PROJECTILE, STUN MARKED",
+    "short": "Bouncing Projectile, Stun Marked",
     "slot": "1st Ability",
     "stats": {
      "Bonus Damage": {
@@ -45610,14 +45675,13 @@
      "Divebomb Knocks Away Marked enemies",
      "Sunbreaker Slows Marked enemies more"
     ],
-    "short": "MARK FOR DAMAGE, EFFECTS",
+    "short": "Mark for Damage, Effects",
     "slot": "2nd Ability",
     "stats": {
      "Bonus Damage": {
-      "text": "0 | 2 | 2.5 | 3 | 3.5 | 4% for every 10% Missing Health",
+      "text": "2 | 2.5 | 3 | 3.5 | 4% for every 10% Missing Health",
       "unit": "% for every % Missing Health",
       "values": [
-       0,
        2,
        2.5,
        3,
@@ -45627,10 +45691,9 @@
       ]
      },
      "Bonus Knockback": {
-      "text": "0 | 25 | 30 | 35 | 40 | 45%",
+      "text": "25 | 30 | 35 | 40 | 45%",
       "unit": "%",
       "values": [
-       0,
        25,
        30,
        35,
@@ -45639,10 +45702,9 @@
       ]
      },
      "Bonus Slow Duration": {
-      "text": "0 | 0.3 | 0.35 | 0.4 | 0.45 | 0.5 seconds",
+      "text": "0.3 | 0.35 | 0.4 | 0.45 | 0.5 seconds",
       "unit": "seconds",
       "values": [
-       0,
        0.3,
        0.35,
        0.4,
@@ -45651,15 +45713,14 @@
       ]
      },
      "Bonus Stun Duration": {
-      "text": "0 | 0.2 | 0.3 | 0.4 | 0.5 | 0.6 seconds",
+      "text": "0.1 | 0.2 | 0.3 | 0.4 | 0.5 seconds",
       "unit": "seconds",
       "values": [
-       0,
+       0.1,
        0.2,
        0.3,
        0.4,
-       0.5,
-       0.6
+       0.5
       ]
      },
      "Cooldown": {
@@ -45700,7 +45761,7 @@
      "You can stay in the air for 1.5 seconds before selecting a landing location",
      "You can move freely while in the air, but are Slowed"
     ],
-    "short": "LEAP, FLY, KNOCKBACK, MARKED",
+    "short": "Leap, Fly, Knockback, Marked",
     "slot": "3rd Ability",
     "stats": {
      "Cooldown": {
@@ -45762,7 +45823,7 @@
     "notes": [
      "Marked enemies are more heavily Slowed"
     ],
-    "short": "LARGE AREA DAMAGE, SLOW MARKED",
+    "short": "Large Area Damage, Slow Marked",
     "slot": "Ultimate",
     "stats": {
      "Cooldown": {
@@ -45895,7 +45956,7 @@
      "Creates 2 Marks if Intelligence is higher than Strength",
      "This ability passes through and damages all enemies, but stops on walls"
     ],
-    "short": "BOUNCING PROJECTILE, STUN MARKED",
+    "short": "",
     "slot": "1st Ability",
     "stats": {
      "Cooldown": {
@@ -45959,14 +46020,13 @@
      "Divebomb Knocks Away Marked enemies",
      "Sunbreaker Slows Marked enemies more"
     ],
-    "short": "MARK FOR DAMAGE, EFFECTS",
+    "short": "Mark for Damage, Effects",
     "slot": "2nd Ability",
     "stats": {
      "Bonus Damage": {
-      "text": "0 | 2 | 2.5 | 3 | 3.5 | 4% for every 10% Missing Health",
+      "text": "2 | 2.5 | 3 | 3.5 | 4% for every 10% Missing Health",
       "unit": "% for every % Missing Health",
       "values": [
-       0,
        2,
        2.5,
        3,
@@ -45976,10 +46036,9 @@
       ]
      },
      "Bonus Knockback": {
-      "text": "0 | 25 | 30 | 35 | 40 | 45%",
+      "text": "25 | 30 | 35 | 40 | 45%",
       "unit": "%",
       "values": [
-       0,
        25,
        30,
        35,
@@ -45988,10 +46047,9 @@
       ]
      },
      "Bonus Slow Duration": {
-      "text": "0 | 0.3 | 0.35 | 0.4 | 0.45 | 0.5 seconds",
+      "text": "0.3 | 0.35 | 0.4 | 0.45 | 0.5 seconds",
       "unit": "seconds",
       "values": [
-       0,
        0.3,
        0.35,
        0.4,
@@ -46052,19 +46110,19 @@
    "hard_cc": [
     {
      "ability": "1st Ability: Ricochet",
-     "evidence": "BOUNCING PROJECTILE, STUN MARKED",
+     "evidence": "Bouncing Projectile, Stun Marked",
      "type": "Stun"
     },
     {
      "ability": "3rd Ability: Divebomb",
-     "evidence": "LEAP, FLY, KNOCKBACK, MARKED",
+     "evidence": "Leap, Fly, Knockback, Marked",
      "type": "Knockback"
     }
    ],
    "mobility": [
     {
      "ability": "3rd Ability: Divebomb",
-     "evidence": "LEAP, FLY, KNOCKBACK, MARKED",
+     "evidence": "Leap, Fly, Knockback, Marked",
      "type": "Leap"
     }
    ],
@@ -46074,7 +46132,7 @@
    "soft_cc": [
     {
      "ability": "Ultimate: Sunbreaker",
-     "evidence": "LARGE AREA DAMAGE, SLOW MARKED",
+     "evidence": "Large Area Damage, Slow Marked",
      "type": "Slow"
     }
    ],
@@ -46086,7 +46144,7 @@
   "scaling": "Hybrid",
   "source": {
    "page": "wiki.smite2.com/w/Hou_Yi",
-   "page_revision_time": "2026-11-17T11:35:12Z",
+   "page_revision_time": "2026-12-15T11:56:00Z",
    "stats": "wiki.smite2.com/w/Data:Gods.json"
   },
   "stats_by_level": {
@@ -49603,21 +49661,21 @@
       ]
      },
      "Damage": {
-      "text": "80 | 120 | 160 | 200 | 240",
+      "text": "80 | 130 | 180 | 230 | 280",
       "unit": "",
       "values": [
        80,
-       120,
-       160,
-       200,
-       240
+       130,
+       180,
+       230,
+       280
       ]
      },
      "Damage Scaling": {
-      "text": "85% Intelligence",
+      "text": "90% Intelligence",
       "unit": "% Intelligence",
       "values": [
-       85
+       90
       ]
      },
      "Movement Speed": {
@@ -49729,17 +49787,17 @@
   "archetype": "Mage",
   "aspect_abilities": [
    {
-    "description": "Fire a blast of gleaming blast light that Shields allied gods and Slows enemy gods. Hitting an enemy god transforms this ability into Threads of Light",
+    "description": "Fire a blast of gleaming light ahead that Shields allied gods, Slows enemy gods and deals Magic Damage to all enemies. Hitting an enemy god transforms this ability into Threads of Light",
     "name": "Gleaming Blast",
     "notes": [],
     "short": "Projectile Shield and Slow",
     "slot": "1st Ability",
     "stats": {
      "Cooldown": {
-      "text": "8 seconds",
+      "text": "8.4 seconds",
       "unit": "seconds",
       "values": [
-       8
+       8.4
       ]
      },
      "Cost": {
@@ -49751,6 +49809,24 @@
        50,
        55,
        60
+      ]
+     },
+     "Damage": {
+      "text": "40 | 50 | 60 | 70 | 80",
+      "unit": "",
+      "values": [
+       40,
+       50,
+       60,
+       70,
+       80
+      ]
+     },
+     "Damage Scaling": {
+      "text": "30% Intelligence",
+      "unit": "% Intelligence",
+      "values": [
+       30
       ]
      },
      "Range": {
@@ -49883,14 +49959,13 @@
     }
    },
    {
-    "description": "Become CC Immune and channel a rainbow beam. Each tick, Heal all allied gods hit, dividing the Heal equally among them",
+    "description": "Become CC Immune and channel a beam. Each tick, Heal all allied gods hit, dividing the Heal equally among them",
     "name": "Great End",
     "notes": [
      "This ability lasts for 3 seconds, ticking every 0.2 seconds",
      "Hitting unique ally gods extends the channel by 1 second, up to a maximum of 6 seconds",
      "Firing the beam grants maximum Rainbow Weaver stacks",
-     "You can move freely in all directions without a backpedal penalty while channeling",
-     "Great End deals no damage, does not Heal you, and does not give additional Echo"
+     "You can move freely in all directions without a backpedal penalty while channeling"
     ],
     "short": "Channeled Heal Beam",
     "slot": "Ultimate",
@@ -50033,7 +50108,7 @@
   "scaling": "INT",
   "source": {
    "page": "wiki.smite2.com/w/Ix_Chel",
-   "page_revision_time": "2026-11-17T11:36:25Z",
+   "page_revision_time": "2026-12-15T11:56:47Z",
    "stats": "wiki.smite2.com/w/Data:Gods.json"
   },
   "stats_by_level": {
@@ -54144,7 +54219,7 @@
     "description": "Leap dealing Physical Damage to enemies when landing. Heal if this ability lands on an enemy",
     "name": "Nimble Strike",
     "notes": [
-     "If you land on an enemy god, Heal for a percentage of their missing health",
+     "If you land on an enemy god, Heal for a percentage of their missing health and reduce your active ability cooldowns",
      "If you land on multiple gods, Heal based on the god that would heal you the most",
      "Applies 2 stacks of Rupture"
     ],
@@ -54184,14 +54259,15 @@
       ]
      },
      "Heal": {
-      "text": "20 | 30 | 40 | 50 | 60",
-      "unit": "",
+      "text": "20 | 30 | 40 | 50 | 60 + 6% of their Missing Health",
+      "unit": "+ % of their Missing Health",
       "values": [
        20,
        30,
        40,
        50,
-       60
+       60,
+       6
       ]
      },
      "Radius": {
@@ -54206,13 +54282,6 @@
       "unit": "meters",
       "values": [
        8.8
-      ]
-     },
-     "god Heal": {
-      "text": "6% Missing Health",
-      "unit": "% Missing Health",
-      "values": [
-       6
       ]
      }
     }
@@ -54829,7 +54898,7 @@
   "scaling": "Hybrid",
   "source": {
    "page": "wiki.smite2.com/w/Kali",
-   "page_revision_time": "2026-10-07T00:02:34Z",
+   "page_revision_time": "2026-12-15T12:01:21Z",
    "stats": "wiki.smite2.com/w/Data:Gods.json"
   },
   "stats_by_level": {
@@ -57832,10 +57901,10 @@
       ]
      },
      "Damage Mitigation": {
-      "text": "1.5% per 2% of Max HP Taken",
+      "text": "2% per 2% of Max HP Taken",
       "unit": "% per % of Max HP Taken",
       "values": [
-       1.5,
+       2,
        2
       ]
      },
@@ -57947,14 +58016,14 @@
       ]
      },
      "Cooldown Reduction": {
-      "text": "0.6 | 0.7 | 0.8 | 0.9 | 1 second",
-      "unit": "second",
+      "text": "0.5 | 0.7 | 0.9 | 1.1 | 1.3 seconds",
+      "unit": "seconds",
       "values": [
-       0.6,
+       0.5,
        0.7,
-       0.8,
        0.9,
-       1
+       1.1,
+       1.3
       ]
      },
      "Cost": {
@@ -58305,7 +58374,7 @@
   "scaling": "INT",
   "source": {
    "page": "wiki.smite2.com/w/Kuzenbo",
-   "page_revision_time": "2026-11-17T15:51:15Z",
+   "page_revision_time": "2026-12-15T10:45:01Z",
    "stats": "wiki.smite2.com/w/Data:Gods.json"
   },
   "stats_by_level": {
@@ -58627,7 +58696,7 @@
     "notes": [
      "The increased damage from this effect also triggers on enemies Blinded by Agonizing Visions"
     ],
-    "short": "BACKSTAB FOR BONUS DAMAGE",
+    "short": "Backstab for Bonus Damage",
     "slot": "Passive",
     "stats": {
      "Damage": {
@@ -58651,7 +58720,7 @@
      "Taking damage while in Stealth partially reveals you for 0.165 seconds",
      "Stealth is broken when hit by Hard CC"
     ],
-    "short": "STEALTH; NEXT ATTACK BLEEDS",
+    "short": "Stealth; Next Attack Bleeds",
     "slot": "1st Ability",
     "stats": {
      "Buff Duration": {
@@ -58662,10 +58731,10 @@
       ]
      },
      "Cooldown": {
-      "text": "15 seconds",
+      "text": "16 seconds",
       "unit": "seconds",
       "values": [
-       15
+       16
       ]
      },
      "Cost": {
@@ -58691,10 +58760,10 @@
       ]
      },
      "Damage Scaling Per Tick": {
-      "text": "20% Strength",
+      "text": "17.5% Strength",
       "unit": "% Strength",
       "values": [
-       20
+       17.5
       ]
      },
      "Movement Speed": {
@@ -58717,7 +58786,7 @@
      "The Vision acts as a wall to enemies only",
      "Loki benefits from Behind You on Blinded enemies from all directions"
     ],
-    "short": "AREA DAMAGE BLIND",
+    "short": "Area Damage Blind",
     "slot": "2nd Ability",
     "stats": {
      "Blind Duration": {
@@ -58811,7 +58880,7 @@
      "Slow is refreshed with each hit but does not stack",
      "This ability can benefit from Behind You"
     ],
-    "short": "CHANNEL DAMAGE CONE",
+    "short": "Channel Damage Cone",
     "slot": "3rd Ability",
     "stats": {
      "Cone Angle": {
@@ -58913,7 +58982,7 @@
      "The second strike deals Physical Damage and Stuns enemies in front of you",
      "Loki locks onto the enemy god closest to the center of the Teleport location, if there is one"
     ],
-    "short": "TELEPORT, STUN, DAMAGE",
+    "short": "Teleport, Stun, Damage",
     "slot": "Ultimate",
     "stats": {
      "Cooldown": {
@@ -59012,7 +59081,7 @@
     "notes": [
      "The increased damage from this effect also triggers on enemies Blinded by Agonizing Visions"
     ],
-    "short": "BACKSTAB FOR BONUS DAMAGE",
+    "short": "Backstab for Bonus Damage",
     "slot": "Passive",
     "stats": {
      "Damage Scaling": {
@@ -59032,7 +59101,7 @@
      "Killing a god resets the cooldown of this ability",
      "You are Slow Immune while buffed"
     ],
-    "short": "NEXT ATTACK BLINDS",
+    "short": "Next Attack Blinds",
     "slot": "1st Ability",
     "stats": {
      "Blind Duration": {
@@ -59091,7 +59160,7 @@
      "The Vision acts as a wall to enemies only",
      "Loki benefits from Behind You on Blinded enemies from all directions"
     ],
-    "short": "AREA DAMAGE BLIND",
+    "short": "Area Damage Blind",
     "slot": "2nd Ability",
     "stats": {
      "Blind Duration": {
@@ -59218,7 +59287,7 @@
    "hard_cc": [
     {
      "ability": "Ultimate: Assassinate",
-     "evidence": "TELEPORT, STUN, DAMAGE",
+     "evidence": "Teleport, Stun, Damage",
      "type": "Stun"
     }
    ],
@@ -59230,7 +59299,7 @@
     },
     {
      "ability": "Ultimate: Assassinate",
-     "evidence": "TELEPORT, STUN, DAMAGE",
+     "evidence": "Teleport, Stun, Damage",
      "type": "Teleport"
     }
    ],
@@ -59239,7 +59308,7 @@
    "self": [
     {
      "ability": "1st Ability: Vanish",
-     "evidence": "STEALTH; NEXT ATTACK BLEEDS",
+     "evidence": "Stealth; Next Attack Bleeds",
      "type": "Stealth"
     },
     {
@@ -59251,7 +59320,7 @@
    "soft_cc": [
     {
      "ability": "2nd Ability: Agonizing Visions",
-     "evidence": "AREA DAMAGE BLIND",
+     "evidence": "Area Damage Blind",
      "type": "Blind"
     },
     {
@@ -59268,7 +59337,7 @@
   "scaling": "STR",
   "source": {
    "page": "wiki.smite2.com/w/Loki",
-   "page_revision_time": "2026-12-14T10:09:54Z",
+   "page_revision_time": "2026-12-15T10:47:11Z",
    "stats": "wiki.smite2.com/w/Data:Gods.json"
   },
   "stats_by_level": {
@@ -59971,13 +60040,23 @@
     }
    }
   ],
-  "archetype": null,
+  "archetype": "Assassin",
   "aspect_abilities": [],
   "attack_range": "Melee",
   "damage_type": "Magical",
-  "game_descriptors": [],
+  "game_descriptors": [
+   "BurstDamage",
+   "Mobile",
+   "Execute"
+  ],
   "healer_tier": null,
-  "item_store_roles": [],
+  "item_store_roles": [
+   "Mid.INT",
+   "Popular",
+   "Solo.INT",
+   "Carry.Hybrid",
+   "Jungle.INT"
+  ],
   "kit": {
    "abilities_considered": 5,
    "counts": {
@@ -60020,14 +60099,279 @@
   },
   "name": "Maman Brigitte",
   "pantheon": "Voodoo",
-  "resource": null,
-  "scaling": null,
+  "resource": "Mana",
+  "scaling": "INT",
   "source": {
    "page": "wiki.smite2.com/w/Maman_Brigitte",
    "page_revision_time": "2026-12-14T11:04:56Z",
-   "stats": null
+   "stats": "wiki.smite2.com/w/Data:Gods.json"
   },
-  "stats_by_level": null,
+  "stats_by_level": {
+   "attack_speed_pct_from_level": [
+    1.61,
+    3.22,
+    4.83,
+    6.44,
+    8.05,
+    9.66,
+    11.27,
+    12.88,
+    14.49,
+    16.1,
+    17.71,
+    19.32,
+    20.93,
+    22.54,
+    24.15,
+    25.76,
+    27.37,
+    28.98,
+    30.59,
+    32.2
+   ],
+   "base_attack_speed": [
+    1.0044,
+    1.0044,
+    1.0044,
+    1.0044,
+    1.0044,
+    1.0044,
+    1.0044,
+    1.0044,
+    1.0044,
+    1.0044,
+    1.0044,
+    1.0044,
+    1.0044,
+    1.0044,
+    1.0044,
+    1.0044,
+    1.0044,
+    1.0044,
+    1.0044,
+    1.0044
+   ],
+   "basic_attack_damage": [
+    33.12,
+    35.328,
+    37.536,
+    39.744,
+    41.952,
+    44.16,
+    46.368,
+    48.576,
+    50.784,
+    52.992,
+    55.2,
+    57.408,
+    59.616,
+    61.824,
+    64.032,
+    66.24,
+    68.448,
+    70.656,
+    72.864,
+    75.072
+   ],
+   "damage_taken_pct": [
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100
+   ],
+   "healing_taken_pct": [
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100
+   ],
+   "health": [
+    569.48,
+    655.96,
+    742.44,
+    828.92,
+    915.4,
+    1001.88,
+    1088.36,
+    1174.84,
+    1261.32,
+    1347.8,
+    1434.28,
+    1520.76,
+    1607.24,
+    1693.72,
+    1780.2,
+    1866.68,
+    1953.16,
+    2039.64,
+    2126.12,
+    2212.6
+   ],
+   "health_regen": [
+    1.7,
+    1.9,
+    2.1,
+    2.3,
+    2.5,
+    2.7,
+    2.9,
+    3.1,
+    3.3,
+    3.5,
+    3.7,
+    3.9,
+    4.1,
+    4.3,
+    4.5,
+    4.7,
+    4.9,
+    5.1,
+    5.3,
+    5.5
+   ],
+   "magical_protection": [
+    27.5,
+    29,
+    30.5,
+    32,
+    33.5,
+    35,
+    36.5,
+    38,
+    39.5,
+    41,
+    42.5,
+    44,
+    45.5,
+    47,
+    48.5,
+    50,
+    51.5,
+    53,
+    54.5,
+    56
+   ],
+   "mana": [
+    296,
+    338,
+    380,
+    422,
+    464,
+    506,
+    548,
+    590,
+    632,
+    674,
+    716,
+    758,
+    800,
+    842,
+    884,
+    926,
+    968,
+    1010,
+    1052,
+    1094
+   ],
+   "mana_regen": [
+    1.5564,
+    1.6764,
+    1.7964,
+    1.9164,
+    2.0364,
+    2.1564,
+    2.2764,
+    2.3964,
+    2.5164,
+    2.6364,
+    2.7564,
+    2.8764,
+    2.9964,
+    3.1164,
+    3.2364,
+    3.3564,
+    3.4764,
+    3.5964,
+    3.7164,
+    3.8364
+   ],
+   "movement_speed": [
+    380,
+    380,
+    380,
+    380,
+    380,
+    380,
+    380,
+    380,
+    380,
+    380,
+    380,
+    380,
+    380,
+    380,
+    380,
+    380,
+    380,
+    380,
+    380,
+    380
+   ],
+   "physical_protection": [
+    19,
+    22,
+    25,
+    28,
+    31,
+    34,
+    37,
+    40,
+    43,
+    46,
+    49,
+    52,
+    55,
+    58,
+    61,
+    64,
+    67,
+    70,
+    73,
+    76
+   ]
+  },
   "stats_patch_version": null,
   "title": "Protector of the Dead",
   "wiki_roles": [
@@ -60852,7 +61196,7 @@
      "You also gain additional Strength equal to 25% of your Movement Speed from items or abilities",
      "The distance traveled during Special Delivery and Sonic Boom contribute to the Damage Bonus"
     ],
-    "short": "MOVE TO GAIN BONUS DAMAGE",
+    "short": "Move to Gain Bonus Damage",
     "slot": "Passive",
     "stats": {
      "Max Damage Boost": {
@@ -60877,7 +61221,7 @@
     "notes": [
      "This ability can Critically Hit, apply Ability Item effects, and apply Attack Item effects"
     ],
-    "short": "AREA DAMAGE",
+    "short": "Area Damage",
     "slot": "1st Ability",
     "stats": {
      "Cooldown": {
@@ -60899,21 +61243,21 @@
       ]
      },
      "Damage": {
-      "text": "80 | 115 | 150 | 185 | 220",
+      "text": "90 | 125 | 160 | 195 | 230",
       "unit": "",
       "values": [
-       80,
-       115,
-       150,
-       185,
-       220
+       90,
+       125,
+       160,
+       195,
+       230
       ]
      },
      "Damage Scaling": {
-      "text": "70% Basic Attack Damage",
+      "text": "80% Basic Attack Damage",
       "unit": "% Basic Attack Damage",
       "values": [
-       70
+       80
       ]
      },
      "Radius": {
@@ -60942,7 +61286,7 @@
     "notes": [
      "Passively gain increased Movement Speed as this ability is ranked up"
     ],
-    "short": "SPEED BUFF, SLOW IMMUNITY",
+    "short": "Speed Buff, Slow Immunity",
     "slot": "2nd Ability",
     "stats": {
      "Attack Speed": {
@@ -61005,7 +61349,7 @@
      "The Spin is treated as a Stun",
      "This ability passes through and damages non-god enemies, but stops on walls and enemy gods"
     ],
-    "short": "DASH, GRAB, THROW",
+    "short": "Dash, Grab, Throw",
     "slot": "3rd Ability",
     "stats": {
      "Cooldown": {
@@ -61230,7 +61574,7 @@
     },
     {
      "ability": "3rd Ability: Special Delivery",
-     "evidence": "DASH, GRAB, THROW",
+     "evidence": "Dash, Grab, Throw",
      "type": "Dash"
     },
     {
@@ -61268,7 +61612,7 @@
   "scaling": "STR",
   "source": {
    "page": "wiki.smite2.com/w/Mercury",
-   "page_revision_time": "2026-10-11T12:46:33Z",
+   "page_revision_time": "2026-12-15T10:48:17Z",
    "stats": "wiki.smite2.com/w/Data:Gods.json"
   },
   "stats_by_level": {
@@ -65826,7 +66170,7 @@
     }
    },
    {
-    "description": "Throw your Armillary Sash, Stunning the first enemy god hit and Leaping to them",
+    "description": "Throw your Armillary Sash, Stunning the first enemy god, jungle monster, or jungle boss hit and pulling you to them",
     "name": "Armillary Sash",
     "notes": [
      "Deal Physical Damage on arrival",
@@ -66336,6 +66680,11 @@
      "type": "Stun"
     },
     {
+     "ability": "3rd Ability: Armillary Sash",
+     "evidence": "Throw your Armillary Sash, Stunning the first enemy god, jungle monster, or jungle boss hit and pulling you to them",
+     "type": "Pull"
+    },
+    {
      "ability": "Ultimate: Wind Fire Wheels",
      "evidence": "After the combo, slam the target down dealing Physical Damage and Knocking Up nearby enemies",
      "type": "Knockup"
@@ -66393,7 +66742,7 @@
   "scaling": "STR",
   "source": {
    "page": "wiki.smite2.com/w/Ne_Zha",
-   "page_revision_time": "2026-11-03T13:51:50Z",
+   "page_revision_time": "2026-12-15T10:50:30Z",
    "stats": "wiki.smite2.com/w/Data:Gods.json"
   },
   "stats_by_level": {
@@ -67724,10 +68073,10 @@
       ]
      },
      "Damage Scaling": {
-      "text": "45% Strength",
+      "text": "50% Strength",
       "unit": "% Strength",
       "values": [
-       45
+       50
       ]
      },
      "Radius": {
@@ -67774,11 +68123,11 @@
       ]
      },
      "Center Damage Scaling": {
-      "text": "90% Strength + 75% Intelligence",
+      "text": "100% Strength + 85% Intelligence",
       "unit": "% Strength + % Intelligence",
       "values": [
-       90,
-       75
+       100,
+       85
       ]
      },
      "Cone Angle": {
@@ -68164,7 +68513,7 @@
   "scaling": "Hybrid",
   "source": {
    "page": "wiki.smite2.com/w/Nemesis",
-   "page_revision_time": "2026-10-07T00:36:44Z",
+   "page_revision_time": "2026-12-15T10:51:24Z",
    "stats": "wiki.smite2.com/w/Data:Gods.json"
   },
   "stats_by_level": {
@@ -69705,7 +70054,8 @@
     "description": "Create a void of darkness at the target location. After a short delay it explodes, dealing Magical Damage and Silencing enemies inside. Enemy gods who walk out before it explodes take part of the explosion damage and are Slowed",
     "name": "Siphon Darkness",
     "notes": [
-     "Cancels the channeled abilities of enemy gods on cast"
+     "Cancels the channeled abilities of enemy gods on cast",
+     "Exit damage does not trigger item effects"
     ],
     "short": "Area Damage and Silence, Slow on Exit",
     "slot": "2nd Ability",
@@ -70418,7 +70768,7 @@
   "scaling": "INT",
   "source": {
    "page": "wiki.smite2.com/w/Nox",
-   "page_revision_time": "2026-12-01T12:30:14Z",
+   "page_revision_time": "2026-12-15T10:53:02Z",
    "stats": "wiki.smite2.com/w/Data:Gods.json"
   },
   "stats_by_level": {
@@ -77011,7 +77361,7 @@
      "Gain bonus Strength, Intelligence, and Attack Speed while in your Mystic Surge based on the rank of Spirit's Cadence",
      "Additionally, Princess Bari's abilities cost no resources to cast"
     ],
-    "short": "DAMAGE = FREE ABILITIES, BUFF",
+    "short": "Damage = Free Abilities, Buff",
     "slot": "Passive",
     "stats": {
      "Attack Speed": {
@@ -77075,7 +77425,7 @@
      "You can only have 3 Bells deployed at once",
      "Pushed Bells pass through and damage all enemies, but bounce off walls"
     ],
-    "short": "AREA DAMAGE SLOW, CREATE BELL",
+    "short": "Area Damage Slow, Create Bell",
     "slot": "1st Ability",
     "stats": {
      "Cooldown": {
@@ -77130,11 +77480,11 @@
       ]
      },
      "Roll Damage Scaling": {
-      "text": "75% Intelligence + 60% Strength",
+      "text": "85% Intelligence + 65% Strength",
       "unit": "% Intelligence + % Strength",
       "values": [
-       75,
-       60
+       85,
+       65
       ]
      },
      "Slow": {
@@ -77160,7 +77510,7 @@
      "-30% Damage to enemies further away",
      "Mystic Surge: +20% Damage and stronger Knockback. Bells pushed are treated as Mystic Surge Bells"
     ],
-    "short": "CONE DAMAGE KNOCKBACK",
+    "short": "Cone Damage Knockback",
     "slot": "2nd Ability",
     "stats": {
      "Cone Angle": {
@@ -77221,7 +77571,7 @@
      "You have no strafing or backpedal penalty while firing",
      "This ability passes through and damages all enemies, and passes through walls"
     ],
-    "short": "DASH, THEN SHOOT",
+    "short": "Dash, Then Shoot",
     "slot": "3rd Ability",
     "stats": {
      "Attack Speed": {
@@ -77265,10 +77615,10 @@
       ]
      },
      "Damage Scaling": {
-      "text": "70% Intelligence + 45% Strength + 100% Attack Damage",
+      "text": "80% Intelligence + 45% Strength + 100% Attack Damage",
       "unit": "% Intelligence + % Strength + % Attack Damage",
       "values": [
-       70,
+       80,
        45,
        100
       ]
@@ -77297,7 +77647,7 @@
      "Casting this ability immediately places you in Mystic Surge for 7 seconds",
      "Gods can receive Guardian Spirits only once per Spirit Cadence use"
     ],
-    "short": "AREA DAMAGE, DEATH IMMUNITY",
+    "short": "Area Damage, Death Immunity",
     "slot": "Ultimate",
     "stats": {
      "Cooldown": {
@@ -77391,14 +77741,14 @@
    "hard_cc": [
     {
      "ability": "2nd Ability: Warding Gust",
-     "evidence": "CONE DAMAGE KNOCKBACK",
+     "evidence": "Cone Damage Knockback",
      "type": "Knockback"
     }
    ],
    "mobility": [
     {
      "ability": "3rd Ability: Reverent Steps",
-     "evidence": "DASH, THEN SHOOT",
+     "evidence": "Dash, Then Shoot",
      "type": "Dash"
     }
    ],
@@ -77408,7 +77758,7 @@
    "soft_cc": [
     {
      "ability": "1st Ability: Sacred Bell",
-     "evidence": "AREA DAMAGE SLOW, CREATE BELL",
+     "evidence": "Area Damage Slow, Create Bell",
      "type": "Slow"
     }
    ],
@@ -77420,7 +77770,7 @@
   "scaling": "Hybrid",
   "source": {
    "page": "wiki.smite2.com/w/Princess_Bari",
-   "page_revision_time": "2026-10-07T00:05:48Z",
+   "page_revision_time": "2026-12-15T10:55:14Z",
    "stats": "wiki.smite2.com/w/Data:Gods.json"
   },
   "stats_by_level": {
@@ -83813,7 +84163,7 @@
      "Heat starts depleting if you have not generated Heat within the last 6 seconds",
      "Heat depletes over time at a rate of 3 Heat per 0.33 seconds"
     ],
-    "short": "HIT ENEMIES, GET STRONGER",
+    "short": "Hit Enemies, Get Stronger",
     "slot": "Passive",
     "stats": {
      "Attack Damage": {
@@ -83856,7 +84206,7 @@
      "This ability hits 3 times over 3 seconds",
      "This ability Heals 6 times over 5 seconds"
     ],
-    "short": "HEAL, AREA DAMAGE",
+    "short": "Heal, Area Damage",
     "slot": "1st Ability",
     "stats": {
      "Cooldown": {
@@ -83938,7 +84288,7 @@
      "Can only trigger ability based items and effects",
      "This ability stops and explodes on first target hit, on walls, or at max range"
     ],
-    "short": "NEXT ATTACK EXPLODES, SLOWING",
+    "short": "Next Attack Explodes, Slowing",
     "slot": "2nd Ability",
     "stats": {
      "Cooldown": {
@@ -84028,7 +84378,7 @@
      "You can cancel out of the Immune state early",
      "This Immune state makes you Damage Immune, Healing Immune, CC Immune, Untargetable, and lets you pass through allies, enemies, and Impediments"
     ],
-    "short": "SPEED UP, THEN BECOME IMMUNE",
+    "short": "Speed Up, Then Become Immune",
     "slot": "3rd Ability",
     "stats": {
      "Buff Duration": {
@@ -84136,7 +84486,7 @@
      "You are CC Immune while using this ability",
      "Areas are selected every 0.18 seconds or when your targeter has moved more than 1.8 meters since the last area was selected"
     ],
-    "short": "MULTIPLE AREA DAMAGE KNOCKBACK",
+    "short": "Multiple Area Damage Knockback",
     "slot": "Ultimate",
     "stats": {
      "Cooldown": {
@@ -84218,7 +84568,7 @@
      "Heat starts depleting if you have not generated Heat within the last 6 seconds",
      "Heat depletes over time at a rate of 3 Heat per 0.33 seconds"
     ],
-    "short": "HIT ENEMIES, ABILITIES GET STRONGER",
+    "short": "Hit Enemies, Abilities Get Stronger",
     "slot": "Passive",
     "stats": {
      "Ability Damage": {
@@ -84244,7 +84594,7 @@
      "Enemies in the pool take Magical Damage repeatedly",
      "Stellar Burst relays a burst to each of your pools",
      "You gain Heat when using this ability",
-     "This ability hits 7 times over 6 seconds",
+     "This ability hits 7 times over 4.5 seconds",
      "This ability Heals 6 times over 5 seconds",
      "Enemies see a warning at the target location while you cast"
     ],
@@ -84270,21 +84620,21 @@
       ]
      },
      "Damage Per Tick": {
-      "text": "45 | 70 | 95 | 120 | 145",
+      "text": "35 | 55 | 75 | 95 | 115",
       "unit": "",
       "values": [
-       45,
-       70,
+       35,
+       55,
+       75,
        95,
-       120,
-       145
+       115
       ]
      },
      "Damage Scaling Per Tick": {
-      "text": "30% Intelligence + 15% Strength",
+      "text": "25% Intelligence + 15% Strength",
       "unit": "% Intelligence + % Strength",
       "values": [
-       30,
+       25,
        15
       ]
      },
@@ -84398,6 +84748,13 @@
       "unit": "meters",
       "values": [
        8.8
+      ]
+     },
+     "Relay Damage": {
+      "text": "70%",
+      "unit": "%",
+      "values": [
+       70
       ]
      },
      "Slow": {
@@ -84533,7 +84890,7 @@
    "hard_cc": [
     {
      "ability": "Ultimate: Supernova",
-     "evidence": "MULTIPLE AREA DAMAGE KNOCKBACK",
+     "evidence": "Multiple Area Damage Knockback",
      "type": "Knockback"
     }
    ],
@@ -84567,14 +84924,14 @@
    "soft_cc": [
     {
      "ability": "2nd Ability: Stellar Burst",
-     "evidence": "NEXT ATTACK EXPLODES, SLOWING",
+     "evidence": "Next Attack Explodes, Slowing",
      "type": "Slow"
     }
    ],
    "sustain": [
     {
      "ability": "1st Ability: Radiance",
-     "evidence": "HEAL, AREA DAMAGE",
+     "evidence": "Heal, Area Damage",
      "type": "Heal"
     }
    ]
@@ -84585,7 +84942,7 @@
   "scaling": "Hybrid",
   "source": {
    "page": "wiki.smite2.com/w/Sol",
-   "page_revision_time": "2026-11-17T15:35:41Z",
+   "page_revision_time": "2026-12-15T10:58:49Z",
    "stats": "wiki.smite2.com/w/Data:Gods.json"
   },
   "stats_by_level": {
@@ -88143,7 +88500,7 @@
      "Your abilities cost Health instead of Mana",
      "The Health threshold is determined by the rank of Hovering Death, using the first rank value when Hovering Death is unranked"
     ],
-    "short": "HEAL, COOLDOWN RESET ON KILL",
+    "short": "Heal, Cooldown Reset on Kill",
     "slot": "Passive",
     "stats": {
      "Cooldown Reduction": {
@@ -88177,7 +88534,7 @@
      "Gods take 12.5% of their Max Health as bonus Physical Damage",
      "This ability stops on first target hit, and does not pass through walls"
     ],
-    "short": "LINE DAMAGE HEAL",
+    "short": "Line Damage Heal",
     "slot": "1st Ability",
     "stats": {
      "Cooldown": {
@@ -88195,14 +88552,14 @@
       ]
      },
      "Damage": {
-      "text": "95 | 165 | 235 | 305 | 375",
+      "text": "85 | 150 | 215 | 280 | 345",
       "unit": "",
       "values": [
-       95,
-       165,
-       235,
-       305,
-       375
+       85,
+       150,
+       215,
+       280,
+       345
       ]
      },
      "Damage Scaling": {
@@ -88242,7 +88599,7 @@
      "You deal bonus damage to and gain bonus Movement Speed when moving towards enemies at low health",
      "Bonus Movement Speed scales from 0% effectiveness to 100% effectiveness. 0% when the target's health is at Execute Threshold and 100% when the target is at 1 health"
     ],
-    "short": "SPEED UP, HUNT DYING ENEMIES",
+    "short": "Speed Up, Hunt Dying Enemies",
     "slot": "2nd Ability",
     "stats": {
      "Bonus Damage": {
@@ -88312,7 +88669,7 @@
     "description": "Swing your scythe, dealing Physical Damage and Silencing enemies in front of you",
     "name": "Soul Reap",
     "notes": [],
-    "short": "CONE SILENCE DAMAGE",
+    "short": "Cone Silence Damage",
     "slot": "3rd Ability",
     "stats": {
      "Cone Angle": {
@@ -88341,21 +88698,21 @@
       ]
      },
      "Damage": {
-      "text": "100 | 150 | 200 | 250 | 300",
+      "text": "85 | 135 | 185 | 235 | 285",
       "unit": "",
       "values": [
-       100,
-       150,
-       200,
-       250,
-       300
+       85,
+       135,
+       185,
+       235,
+       285
       ]
      },
      "Damage Scaling": {
-      "text": "80% Strength",
+      "text": "75% Strength",
       "unit": "% Strength",
       "values": [
-       80
+       75
       ]
      },
      "Radius": {
@@ -88384,7 +88741,7 @@
      "If Thanatos is aiming at an invalid location when the ultimate expires, he will land on the last valid aimed location",
      "You are CC Immune while using this ability"
     ],
-    "short": "FLY, STUN AND EXECUTE",
+    "short": "Fly, Stun and Execute",
     "slot": "Ultimate",
     "stats": {
      "Cooldown": {
@@ -88459,7 +88816,7 @@
      "Your abilities cost Health instead of Mana",
      "The Health threshold is determined by the rank of Hovering Death, using the first rank value when Hovering Death is unranked"
     ],
-    "short": "MAX HEALTH ON KILL",
+    "short": "Max Health on Kill",
     "slot": "Passive",
     "stats": {
      "Cooldown Reduction": {
@@ -88492,7 +88849,7 @@
      "Deal additional Physical Damage based off your Max Health",
      "Gain Healing per enemy hit, based off your Max Health"
     ],
-    "short": "CONE SILENCE HEAL",
+    "short": "Cone Silence Heal",
     "slot": "3rd Ability",
     "stats": {
      "Bonus Damage Scaling": {
@@ -88581,12 +88938,12 @@
    "hard_cc": [
     {
      "ability": "3rd Ability: Soul Reap",
-     "evidence": "CONE SILENCE DAMAGE",
+     "evidence": "Cone Silence Damage",
      "type": "Silence"
     },
     {
      "ability": "Ultimate: Hovering Death",
-     "evidence": "FLY, STUN AND EXECUTE",
+     "evidence": "Fly, Stun and Execute",
      "type": "Stun"
     }
    ],
@@ -88600,7 +88957,7 @@
     },
     {
      "ability": "Ultimate: Hovering Death",
-     "evidence": "FLY, STUN AND EXECUTE",
+     "evidence": "Fly, Stun and Execute",
      "type": "Execute"
     }
    ],
@@ -88621,12 +88978,12 @@
    "sustain": [
     {
      "ability": "Passive: Harvester of Souls",
-     "evidence": "HEAL, COOLDOWN RESET ON KILL",
+     "evidence": "Heal, Cooldown Reset on Kill",
      "type": "Heal"
     },
     {
      "ability": "1st Ability: Death Scythe",
-     "evidence": "LINE DAMAGE HEAL",
+     "evidence": "Line Damage Heal",
      "type": "Heal"
     }
    ]
@@ -88637,7 +88994,7 @@
   "scaling": "STR",
   "source": {
    "page": "wiki.smite2.com/w/Thanatos",
-   "page_revision_time": "2026-10-07T00:51:37Z",
+   "page_revision_time": "2026-12-15T11:00:56Z",
    "stats": "wiki.smite2.com/w/Data:Gods.json"
   },
   "stats_by_level": {

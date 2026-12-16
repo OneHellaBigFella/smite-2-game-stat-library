@@ -910,7 +910,7 @@
    "Skeggox",
    "Adamantine Sickle"
   ],
-  "cost": 350,
+  "cost": 450,
   "god_specific": false,
   "kind": "item",
   "name": "Bloodforge",
@@ -918,14 +918,14 @@
   "removed": false,
   "source": {
    "page": "wiki.smite2.com/w/Bloodforge",
-   "page_revision_time": "2026-09-22T11:54:52Z"
+   "page_revision_time": "2026-12-15T11:12:34Z"
   },
   "stats": {
    "lifesteal_pct": 7.5,
-   "strength": 55
+   "strength": 65
   },
   "tier": 3,
-  "total_cost": 2550,
+  "total_cost": 2650,
   "type": "Offensive",
   "unparsed_stats": []
  },
@@ -1032,10 +1032,10 @@
   "removed": false,
   "source": {
    "page": "wiki.smite2.com/w/Book_of_Thoth",
-   "page_revision_time": "2026-07-02T18:43:11Z"
+   "page_revision_time": "2026-12-15T11:13:04Z"
   },
   "stats": {
-   "intelligence": 30,
+   "intelligence": 35,
    "mana_regen": 4,
    "max_mana": 350
   },
@@ -1077,13 +1077,17 @@
  },
  "Bowl Drum": {
   "active": null,
-  "adaptive_stat": null,
+  "adaptive_stat": {
+   "intelligence": 10.0,
+   "strength": 5.0
+  },
   "builds_into": [
    "Eye of the Storm",
    "Omen Drum",
    "The Cosmic Horror"
   ],
   "categories": [
+   "Adaptive",
    "Echo",
    "Tier 2"
   ],
@@ -1092,11 +1096,11 @@
   "god_specific": false,
   "kind": "item",
   "name": "Bowl Drum",
-  "passive": null,
+  "passive": "Adaptive Stat: +5 Strength or +10 Intelligence (based on highest item stat).",
   "removed": false,
   "source": {
    "page": "wiki.smite2.com/w/Bowl_Drum",
-   "page_revision_time": "2026-03-26T02:07:10Z"
+   "page_revision_time": "2026-12-15T11:10:11Z"
   },
   "stats": {
    "echo": 10
@@ -1587,7 +1591,7 @@
   "unparsed_stats": []
  },
  "Circe's Hexstone": {
-  "active": "On Use:\n*Become Polymorphed\n*Dash Forward, dealing 50 Physical Damage\n*+CC Immune\n*+60 Physical and Magical Protection\nOn Enemy God Hit:\n*Knock Up\n*Bonus Damage equal to 10% of Current Health\n*-40s Cooldown\nCooldown: 120s\nYou can own up to 3 active items at once",
+  "active": "On Use:\n*Become Polymorphed\n*Dash Forward, dealing 50 Physical Damage\n*+CC Immune\n*+60 Physical and Magical Protection\nOn Enemy God Hit:\n*Knock Up\n*Bonus Damage equal to 12.5% of Current Health\n*-60s Cooldown\nCooldown: 120s\nYou can own up to 3 active items at once",
   "adaptive_stat": null,
   "builds_into": [],
   "categories": [
@@ -1612,12 +1616,12 @@
   "removed": false,
   "source": {
    "page": "wiki.smite2.com/w/Circe's_Hexstone",
-   "page_revision_time": "2026-02-16T22:44:21Z"
+   "page_revision_time": "2026-12-15T11:13:33Z"
   },
   "stats": {
    "cooldown_rate": 10,
    "health_regen": 4,
-   "max_health": 250
+   "max_health": 300
   },
   "tier": 3,
   "total_cost": 2750,
@@ -1956,8 +1960,8 @@
  "Damaru": {
   "active": null,
   "adaptive_stat": {
-   "intelligence": 50.0,
-   "strength": 35.0
+   "intelligence": 60.0,
+   "strength": 40.0
   },
   "builds_into": [],
   "categories": [
@@ -1977,11 +1981,11 @@
   "god_specific": false,
   "kind": "item",
   "name": "Damaru",
-  "passive": "Adaptive Stat: +35 Strength or +50 Intelligence (based on highest item stat).\nEach time you Echo hitting a God or Jungle Boss: Gain +1 Stack of Rhythm\n*Each Stack of Rhythm gives +2% Movement Speed for 5s up to 5 stacks.\nAt 5 Stacks of Rhythm: Remove all stacks and gain Harmonized\n*Harmonized gives +15% Movement Speed for 10s.\n*While Harmonized you cannot gain Rhythm",
+  "passive": "Adaptive Stat: +40 Strength or +60 Intelligence (based on highest item stat).\nEach time you Echo hitting a God or Jungle Boss: Gain +1 Stack of Rhythm\n*Each Stack of Rhythm gives +2% Movement Speed for 5s up to 5 stacks.\nAt 5 Stacks of Rhythm: Remove all stacks and gain Harmonized\n*Harmonized gives +15% Movement Speed for 10s.\n*While Harmonized you cannot gain Rhythm",
   "removed": false,
   "source": {
    "page": "wiki.smite2.com/w/Damaru",
-   "page_revision_time": "2026-09-02T02:27:36Z"
+   "page_revision_time": "2026-12-15T11:04:44Z"
   },
   "stats": {
    "cooldown_rate": 10,
@@ -2053,11 +2057,11 @@
   "removed": false,
   "source": {
    "page": "wiki.smite2.com/w/Death_Metal",
-   "page_revision_time": "2026-09-22T12:09:20Z"
+   "page_revision_time": "2026-12-15T11:14:33Z"
   },
   "stats": {
-   "crit_chance_pct": 20,
-   "intelligence": 40,
+   "crit_chance_pct": 25,
+   "intelligence": 55,
    "strength": 35
   },
   "tier": 3,
@@ -2339,10 +2343,10 @@
   "removed": false,
   "source": {
    "page": "wiki.smite2.com/w/Doom_Orb",
-   "page_revision_time": "2026-12-01T12:40:12Z"
+   "page_revision_time": "2026-12-15T11:14:55Z"
   },
   "stats": {
-   "intelligence": 70,
+   "intelligence": 75,
    "mana_regen": 2,
    "max_mana": 200,
    "penetration_flat": 10
@@ -2917,16 +2921,16 @@
   "god_specific": false,
   "kind": "item",
   "name": "Eye of the Storm",
-  "passive": "Each time you Echo: Gain +1 Stack \nAt 10 Stacks Next time you Echo:\n*Open a storm within 4.8m, dealing Physical Damage every .5s for 3s.\n*Damage = 10 + 20% of your Strength\n*Storm will only spawn when hitting a god or Jungle Boss",
+  "passive": "Each time you Echo: Gain +1 Stack \nAt 10 Stacks Next time you Echo:\n*Open a storm within 4.8m, dealing Physical Damage every .5s for 3s.\n*Damage = 10 + 15% of your Strength\n*Storm will only spawn when hitting a god or Jungle Boss",
   "removed": false,
   "source": {
    "page": "wiki.smite2.com/w/Eye_of_the_Storm",
-   "page_revision_time": "2026-10-20T12:47:37Z"
+   "page_revision_time": "2026-12-15T11:06:30Z"
   },
   "stats": {
    "echo": 30,
-   "health_regen": 4,
-   "strength": 40
+   "penetration_flat": 10,
+   "strength": 50
   },
   "tier": 3,
   "total_cost": 2600,
@@ -3581,7 +3585,7 @@
    "Adroit Ring",
    "Oracle Staff"
   ],
-  "cost": 1050,
+  "cost": 900,
   "god_specific": false,
   "kind": "item",
   "name": "Heartwood Charm",
@@ -3589,16 +3593,16 @@
   "removed": false,
   "source": {
    "page": "wiki.smite2.com/w/Heartwood_Charm",
-   "page_revision_time": "2026-10-06T12:02:33Z"
+   "page_revision_time": "2026-12-15T11:15:28Z"
   },
   "stats": {
    "cooldown_rate": 20,
-   "intelligence": 45,
+   "intelligence": 50,
    "mana_regen": 5,
    "max_mana": 250
   },
   "tier": 3,
-  "total_cost": 2650,
+  "total_cost": 2500,
   "type": "Defensive",
   "unparsed_stats": []
  },
@@ -4339,7 +4343,7 @@
   "unparsed_stats": []
  },
  "Lifebinder": {
-  "active": "On Use: Fire a projectile that deals 60 (+8 per Level) Magic Damage.\n*Marks enemy Gods for 6s \n*First ally to damage a Marked target:\n**+70 (+7 per Level) Heal\n**+70 (+7 per Level) Shield \n**Healing and Shielding from this effect are increase by your Healing and Shielding Strength at 150% effectiveness.\n**Consumes the Mark \nCooldown: 20s\nYou can own up to 3 active items at once",
+  "active": "On Use: Fire a projectile that deals 60 (+8 per Level) Magic Damage.\n*Marks enemy Gods for 6s \n*First ally to damage a Marked target:\n**+70 (+7 per Level) Heal\n**+70 (+7 per Level) Shield \n**Healing and Shielding from this effect are increase by your Healing and Shielding Strength at 200% effectiveness.\n**Consumes the Mark \nCooldown: 20s\nYou can own up to 3 active items at once",
   "adaptive_stat": null,
   "builds_into": [],
   "categories": [
@@ -4360,16 +4364,16 @@
   "god_specific": false,
   "kind": "item",
   "name": "Lifebinder",
-  "passive": "+8% Increased Healing and Shielding",
+  "passive": "+10% Increased Healing and Shielding",
   "removed": false,
   "source": {
    "page": "wiki.smite2.com/w/Lifebinder",
-   "page_revision_time": "2026-09-07T19:50:31Z"
+   "page_revision_time": "2026-12-15T11:17:46Z"
   },
   "stats": {
    "intelligence": 40,
    "mana_regen": 4,
-   "max_health": 200
+   "max_health": 300
   },
   "tier": 3,
   "total_cost": 2400,
@@ -4589,7 +4593,6 @@
    "Oni Hunter's Garb",
    "Scepter of Dominion",
    "Transcendence",
-   "Xibalban Effigy",
    "Yogi's Necklace"
   ],
   "categories": [
@@ -5441,10 +5444,10 @@
   "removed": false,
   "source": {
    "page": "wiki.smite2.com/w/Oracle_Staff",
-   "page_revision_time": "2026-09-07T19:44:06Z"
+   "page_revision_time": "2026-12-15T11:18:01Z"
   },
   "stats": {
-   "intelligence": 20,
+   "intelligence": 25,
    "mana_regen": 1,
    "max_mana": 150
   },
@@ -5885,11 +5888,11 @@
   "removed": false,
   "source": {
    "page": "wiki.smite2.com/w/Ragnarok's_Wake",
-   "page_revision_time": "2026-05-11T12:22:40Z"
+   "page_revision_time": "2026-12-15T11:19:02Z"
   },
   "stats": {
    "max_health": 250,
-   "physical_protection": 45
+   "physical_protection": 55
   },
   "tier": 3,
   "total_cost": 2600,
@@ -6604,7 +6607,8 @@
   "active": null,
   "adaptive_stat": null,
   "builds_into": [
-   "Olmec Blue"
+   "Olmec Blue",
+   "Xibalban Effigy"
   ],
   "categories": [
    "Health Regen",
@@ -6630,7 +6634,7 @@
   "unparsed_stats": []
  },
  "Scepter of Dominion": {
-  "active": "On Use: Create a zone that puts gods into Stasis.\n*The Zone appears after 1s\n*The Stasis lasts 2s\nCooldown: 90s\nYou can own up to 3 active items at once",
+  "active": "On Use: Create a zone that puts gods into Stasis.\n*The Zone appears after 1s\n*The Stasis lasts 2s\n*Per enemy god in Stasis: +15 Intelligence for 8s\nCooldown: 90s\nYou can own up to 3 active items at once",
   "adaptive_stat": null,
   "builds_into": [],
   "categories": [
@@ -6654,7 +6658,7 @@
   "removed": false,
   "source": {
    "page": "wiki.smite2.com/w/Scepter_of_Dominion",
-   "page_revision_time": "2026-02-16T22:47:21Z"
+   "page_revision_time": "2026-12-15T11:19:57Z"
   },
   "stats": {
    "intelligence": 30,
@@ -6969,11 +6973,11 @@
   "removed": false,
   "source": {
    "page": "wiki.smite2.com/w/Shield_Splitter",
-   "page_revision_time": "2026-09-22T12:17:26Z"
+   "page_revision_time": "2026-12-15T11:20:21Z"
   },
   "stats": {
-   "magical_protection": 15,
-   "physical_protection": 15,
+   "magical_protection": 20,
+   "physical_protection": 20,
    "strength": 45
   },
   "tier": 3,
@@ -7281,7 +7285,7 @@
   "unparsed_stats": []
  },
  "Soul Locket": {
-  "active": "On Use: Gain Spirit Walk for 2.5s, consuming your Soul stacks and granting you 2% Damage Reduction for each stack consumed and +20% Movement Speed.\n*Can pass through players and player-made walls\nCooldown: 100s\nYou can own up to 3 active items at once",
+  "active": "On Use: Gain Spirit Walk for 2.5s, consuming your Soul stacks and granting you 10% Damage Reduction plus 2.4% for each stack consumed and +20% Movement Speed.\n*Can pass through players and player-made walls \nCooldown: 90s\nYou can own up to 3 active items at once",
   "adaptive_stat": null,
   "builds_into": [],
   "categories": [
@@ -7302,16 +7306,16 @@
   "god_specific": false,
   "kind": "item",
   "name": "Soul Locket",
-  "passive": "+10% Increased Healing and Shielding\nAbility Buffed, Healed, or Shielded another Allied God: Gain a Soul stack (Max 35).",
+  "passive": "+10% Increased Healing and Shielding\nAbility Buffed, Healed, or Shielded another Allied God: Gain a Soul stack (Max 25).\n*Applies one stack per target per ability use.",
   "removed": false,
   "source": {
    "page": "wiki.smite2.com/w/Soul_Locket",
-   "page_revision_time": "2026-11-03T13:58:05Z"
+   "page_revision_time": "2026-12-15T11:23:01Z"
   },
   "stats": {
    "intelligence": 50,
    "mana_regen": 5,
-   "max_health": 200
+   "max_health": 250
   },
   "tier": 3,
   "total_cost": 2450,
@@ -7877,10 +7881,10 @@
   "unparsed_stats": []
  },
  "Sundering Echo": {
-  "active": "On Use:\n*Bleed enemies, dealing 25 (+4 per Level) True Damage 5 times over 4s. Jungle Monsters and Bosses take 50 (+8 per Level) instead.\n*Enemies who die while bleeding explode, applying the bleed to nearby enemies.\n-30s Cooldown if only used on Jungle Monsters/Bosses.\nCooldown: 120s",
+  "active": "On Use:\n*Bleed enemies, dealing 25 (+4 per Level) True Damage 4 times over 4s. Jungle Monsters and Bosses take 50 (+8 per Level) instead.\n*Enemies who die while bleeding explode, applying the bleed to nearby enemies.\n-30s Cooldown if only used on Jungle Monsters/Bosses.\nCooldown: 120s",
   "adaptive_stat": {
-   "intelligence": 45.0,
-   "strength": 25.0
+   "intelligence": 35.0,
+   "strength": 20.0
   },
   "builds_into": [],
   "categories": [
@@ -7898,11 +7902,11 @@
   "god_specific": false,
   "kind": "relic",
   "name": "Sundering Echo",
-  "passive": "Adaptive Stat: +25 Strength or +45 Intelligence (based on highest item stat).\n+7.5% of all Stats from Items.",
+  "passive": "Adaptive Stat: +20 Strength or +35 Intelligence (based on highest item stat).\n+7.5% of all Stats from Items.",
   "removed": false,
   "source": {
    "page": "wiki.smite2.com/w/Sundering_Echo",
-   "page_revision_time": "2026-02-14T23:55:52Z"
+   "page_revision_time": "2026-12-15T11:23:38Z"
   },
   "stats": {},
   "tier": null,
@@ -8050,6 +8054,7 @@
   "adaptive_stat": null,
   "builds_into": [],
   "categories": [
+   "Cooldown Rate",
    "Echo",
    "Flat Penetration",
    "Intelligence",
@@ -8066,13 +8071,14 @@
   "god_specific": false,
   "kind": "item",
   "name": "The Cosmic Horror",
-  "passive": "Each time you Echo: +1 Stack.\nAt 3 Stacks: Next time you Echo:\n*Spawn a tentacle that deals deals Bonus Magical Damage (45% Intelligence over 1.5s)\n*Stacks are removed when a tentacle spawns.\n*Tentacles can spawn once every second.\n*Tentacles will only spawn when hitting a God or Jungle Boss",
+  "passive": "Each time you Echo: +1 Stack.\nAt 3 Stacks: Next time you Echo:\n*Spawn a tentacle that deals deals Bonus Magical Damage (20 + 30% Intelligence)\n*Stacks are removed when a tentacle spawns.\n*Tentacles can spawn once every second.\n*Tentacles will only spawn when hitting a God or Jungle Boss",
   "removed": false,
   "source": {
    "page": "wiki.smite2.com/w/The_Cosmic_Horror",
-   "page_revision_time": "2026-08-11T09:18:08Z"
+   "page_revision_time": "2026-12-15T11:08:06Z"
   },
   "stats": {
+   "cooldown_rate": 10,
    "echo": 20,
    "intelligence": 55,
    "penetration_flat": 10
@@ -8363,12 +8369,15 @@
  },
  "Totem of Death": {
   "active": null,
-  "adaptive_stat": null,
+  "adaptive_stat": {
+   "intelligence": 55.0,
+   "strength": 40.0
+  },
   "builds_into": [],
   "categories": [
+   "Adaptive",
    "Cooldown Rate",
    "Echo",
-   "Intelligence",
    "Offensive",
    "Passive",
    "Tier 3"
@@ -8381,16 +8390,15 @@
   "god_specific": false,
   "kind": "item",
   "name": "Totem of Death",
-  "passive": "Each time you Echo: \n* Deals Bonus Magical Damage equal to 8% of target's Missing Health\n*Can only affect Gods.\n*Can only occur once every second.",
+  "passive": "Adaptive Stat: +40 Strength or +55 Intelligence (based on highest item stat).\nEach time you Echo:\n* Deals Bonus Magical Damage equal to 25 + 4% of target's Missing Health\n*Can only affect Gods.\n*Can only occur once every second.",
   "removed": false,
   "source": {
    "page": "wiki.smite2.com/w/Totem_of_Death",
-   "page_revision_time": "2026-08-25T08:46:13Z"
+   "page_revision_time": "2026-12-15T11:12:13Z"
   },
   "stats": {
    "cooldown_rate": 20,
-   "echo": 10,
-   "intelligence": 55
+   "echo": 10
   },
   "tier": 3,
   "total_cost": 2800,
@@ -9127,9 +9135,8 @@
   "builds_into": [],
   "categories": [
    "Defensive",
+   "Health Regen",
    "Magical Protection",
-   "Mana Regen",
-   "Max Mana",
    "Moonlight Phase",
    "Passive",
    "Physical Protection",
@@ -9137,9 +9144,9 @@
   ],
   "components": [
    "Stalwart Sigil",
-   "Mana Tome"
+   "Sash"
   ],
-  "cost": 1100,
+  "cost": 1300,
   "god_specific": false,
   "kind": "item",
   "name": "Xibalban Effigy",
@@ -9147,13 +9154,12 @@
   "removed": false,
   "source": {
    "page": "wiki.smite2.com/w/Xibalban_Effigy",
-   "page_revision_time": "2026-10-20T12:50:54Z"
+   "page_revision_time": "2026-12-15T11:26:33Z"
   },
   "stats": {
-   "magical_protection": 30,
-   "mana_regen": 4,
-   "max_mana": 300,
-   "physical_protection": 30
+   "health_regen": 6,
+   "magical_protection": 35,
+   "physical_protection": 35
   },
   "tier": 3,
   "total_cost": 2750,
